@@ -1,0 +1,12 @@
+{
+  "updated": null,
+  "demo": true,
+  "start": [14.5995, 121.0365],
+  "places": [
+    { "id": "demo1", "lat": 14.60075, "lon": 121.03755, "name": "Sample Train Station", "kind": "station", "sure": true, "free": true, "hours": "Mo-Su 05:00-22:00" },
+    { "id": "demo2", "lat": 14.6004, "lon": 121.0339, "name": "Sample Gas Station", "kind": "fuel", "sure": false, "hours": "24/7" },
+    { "id": "demo3", "lat": 14.59615, "lon": 121.03895, "name": "Sample Mall", "kind": "mall", "sure": true, "free": true, "wheelchair": true, "bidet": true, "hours": "Mo-Su 10:00-21:00" },
+    { "id": "demo4", "lat": 14.5956, "lon": 121.0332, "name": "Sample Park CR", "kind": "toilets", "sure": true, "free": false, "price": "5 PHP" },
+    { "id": "demo5", "lat": 14.6051, "lon": 121.0402, "name": "Sample Bus Terminal", "kind": "terminal", "sure": false }
+  ]
+}

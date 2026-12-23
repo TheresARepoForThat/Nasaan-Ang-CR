@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Nearest CR</title>
+    <meta name="description" content="Find the closest public bathroom in Metro Manila. Free, no account, no ads." />
+    <meta name="theme-color" content="#ffc800" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="icon" href="icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="icons/icon-180.png" />
+    <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <p id="notice" hidden></p>
+
+    <!-- app.js fills this in: the start screen, then the answer -->
+    <section id="sign" aria-live="polite"></section>
+
+    <div id="map-area">
+      <div id="map"></div>
+      <button id="pick" type="button">Pick a spot</button>
+    </div>
+
+    <main>
+      <div id="filters" hidden role="group" aria-label="Only show CRs that are">
+        <button type="button" data-filter="sure" aria-pressed="false">Known CRs</button>
+        <button type="button" data-filter="free" aria-pressed="false">Free</button>
+        <button type="button" data-filter="open" aria-pressed="false">Open now</button>
+        <button type="button" data-filter="wheelchair" aria-pressed="false">Wheelchair</button>
+        <button type="button" data-filter="bidet" aria-pressed="false">Bidet</button>
+      </div>
+      <section id="details" hidden></section>
+      <ol id="list"></ol>
+      <footer>
+        <p id="freshness"></p>
+        <p>
+          Distances are in a straight line, so the walk is a bit longer. Always check before you
+          run.
+        </p>
+        <p><a id="add-missing" href="https://www.openstreetmap.org/note/new#map=12/14.6/121.03" target="_blank" rel="noopener">Add a missing CR on OpenStreetMap</a></p>
+        <p>
+          We never see or save your location. Places come from
+          <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>.
+          Made with AI, free and open source.
+        </p>
+      </footer>
+    </main>
+
+    <div id="undo" role="status" hidden></div>
+
+    <script src="vendor/leaflet/leaflet.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
