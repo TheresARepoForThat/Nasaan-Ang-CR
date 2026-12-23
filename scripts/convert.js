@@ -7,7 +7,7 @@ const KIND_NAMES = {
   mall: 'Mall',
   fuel: 'Gas station',
   station: 'Train station',
-  terminal: 'Bus terminal',
+  terminal: 'Terminal',
 };
 const NO_ENTRY = new Set(['private', 'no', 'employees', 'residents', 'students']);
 const SAME_SPOT = 40; // meters: a mapped CR this close to a "probably" place replaces it

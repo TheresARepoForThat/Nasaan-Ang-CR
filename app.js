@@ -56,7 +56,7 @@ const LIKELY = {
   mall: 'Malls usually have a CR',
   fuel: 'Gas stations usually have a CR',
   station: 'Stations usually have a CR, maybe past the gates',
-  terminal: 'Bus terminals usually have a CR',
+  terminal: 'Terminals often have a CR',
 };
 
 function facts(place) {
