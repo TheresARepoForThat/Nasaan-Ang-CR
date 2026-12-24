@@ -3,6 +3,7 @@
 @font-face { font-family: Overpass; font-weight: 900; font-display: swap; src: url(fonts/overpass-900.woff2); }
 
 :root {
+  color-scheme: only light; /* stops browsers from forcing dark mode on the yellow sign */
   --sign: #ffc800;
   --ink: #16150f;
   --soft-ink: #5a574c;
