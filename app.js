@@ -9,6 +9,7 @@ const PHILIPPINES = L.latLngBounds([4.4, 116.7], [21.3, 126.8]);
 const REACHES = [0.25, 0.75, 1.5]; // degrees: how far to look, wider when little is near
 const METERS_PER_DEGREE = 103000; // the least a degree measures anywhere in the country
 const WALKABLE = 3000; // meters
+const FAR = 50000; // meters: past this, only the closest place is worth showing
 const PICK_ZOOM = 12; // a tap from further out is too rough, so it zooms in first
 const TILES = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 const DEMO = new URLSearchParams(location.search).has('demo') || window.CR_DEMO === true;
@@ -349,7 +350,7 @@ function render() {
   }
 
   const chosen = ranked.find((place) => place.id === chosenId) || ranked[0];
-  const places = ranked.slice(0, HOW_MANY);
+  const places = ranked.filter((place, i) => i === 0 || place.meters <= FAR).slice(0, HOW_MANY);
   if (!places.includes(chosen)) places.push(chosen);
   shownPlace = chosen;
 

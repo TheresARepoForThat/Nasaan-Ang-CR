@@ -5,11 +5,11 @@ import { mkdir, rm, writeFile } from 'node:fs/promises';
 import { cellName } from '../logic.js';
 import { convert } from './convert.js';
 
-// Free servers whose rules allow apps to use them. They are often busy, so the
+// Free servers whose rules allow apps to use them, freshest map first. They are often busy, so the
 // script tries them in turn, a few rounds, with a break in between.
 const SERVERS = [
-  'https://overpass.private.coffee/api/interpreter',
   'https://maps.mail.ru/osm/tools/overpass/api/interpreter',
+  'https://overpass.private.coffee/api/interpreter',
 ];
 const ROUNDS = 5;
 const BREAK = 60_000; // milliseconds
