@@ -17,6 +17,25 @@ export function distance([lat1, lon1], [lat2, lon2]) {
   return 2 * EARTH_RADIUS * Math.asin(Math.sqrt(a));
 }
 
+/**
+ * The list is split into squares of half a degree (about 55 km), one file each,
+ * so a phone only downloads the squares around it.
+ */
+const CELL = 0.5; // degrees
+const cellIndex = (degrees) => Math.floor(degrees / CELL);
+export const cellName = (lat, lon) => `${cellIndex(lat)}_${cellIndex(lon)}`;
+
+/** The names of all squares within "reach" degrees of a point. */
+export function cellsAround([lat, lon], reach) {
+  const names = [];
+  for (let y = cellIndex(lat - reach); y <= cellIndex(lat + reach); y += 1) {
+    for (let x = cellIndex(lon - reach); x <= cellIndex(lon + reach); x += 1) {
+      names.push(`${y}_${x}`);
+    }
+  }
+  return names;
+}
+
 /** Compass direction from one point to another: 0 is north, 90 is east. */
 export function bearing([lat1, lon1], [lat2, lon2]) {
   const turn = radians(lon2 - lon1);

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
-  bearing, distance, formatClock, formatDistance, openStatus, parseHours, rank, withAnswers,
+  bearing, cellName, cellsAround, distance, formatClock, formatDistance, openStatus, parseHours, rank, withAnswers,
 } from '../logic.js';
 
 // 2026-12-23 is a Wednesday. Manila is UTC+8.
@@ -65,4 +65,10 @@ test('ranking', () => {
 test('a person\'s answers win over the map data', () => {
   assert.equal(withAnswers({ free: true }, { free: false }).free, false);
   assert.equal(withAnswers({ sure: false }, { here: true }).sure, true);
+});
+
+test('areas around a point', () => {
+  assert.equal(cellName(14.6, 121.04), '29_242');
+  assert.deepEqual(cellsAround([14.75, 121.25], 0.1), ['29_242']);
+  assert.deepEqual(cellsAround([14.6, 121.04], 0.25), ['28_241', '28_242', '29_241', '29_242']);
 });

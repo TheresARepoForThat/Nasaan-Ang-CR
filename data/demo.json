@@ -1,6 +1,6 @@
 {
   "updated": null,
-  "demo": true,
+  "cells": [],
   "start": [14.5995, 121.0365],
   "places": [
     { "id": "demo1", "lat": 14.60075, "lon": 121.03755, "name": "Sample Train Station", "kind": "station", "sure": true, "free": true, "hours": "Mo-Su 05:00-22:00" },

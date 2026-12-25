@@ -13,6 +13,7 @@ const NO_ENTRY = new Set(['private', 'no', 'employees', 'residents', 'students']
 const SAME_SPOT = 40; // meters: a mapped CR this close to a "probably" place replaces it
 const SAME_STATION = 200; // meters: one station is often mapped several times
 const NEARBY = 150; // meters: used to name a CR that has no name of its own
+const GRID = 0.01; // degrees, about 1 km: must stay above every distance here
 
 function kindOf(tags) {
   if (tags.amenity === 'toilets') return 'toilets';
@@ -57,35 +58,56 @@ function toPlace(element) {
   };
 }
 
+const point = (place) => [place.lat, place.lon];
+
+// Sorts places into small squares, so finding neighbors stays fast for a whole country.
+function neighborhood(places = []) {
+  const squares = new Map();
+  const index = (degrees) => Math.floor(degrees / GRID);
+  const add = (place) => {
+    const key = `${index(place.lat)}_${index(place.lon)}`;
+    if (!squares.has(key)) squares.set(key, []);
+    squares.get(key).push(place);
+  };
+  const near = (place, meters) => {
+    const found = [];
+    for (const y of [-1, 0, 1]) {
+      for (const x of [-1, 0, 1]) {
+        const key = `${index(place.lat) + y}_${index(place.lon) + x}`;
+        for (const other of squares.get(key) || []) {
+          const away = distance(point(place), point(other));
+          if (other !== place && away < meters) found.push({ other, away });
+        }
+      }
+    }
+    return found.sort((a, b) => a.away - b.away).map(({ other }) => other);
+  };
+  places.forEach(add);
+  return { add, near };
+}
+
 export function convert(elements) {
   const all = elements.map(toPlace).filter(Boolean);
-  const point = (place) => [place.lat, place.lon];
-  const sure = all.filter((place) => place.sure);
-  const named = all.filter((place) => place.name && place.kind !== 'toilets');
+  const sure = neighborhood(all.filter((place) => place.sure));
+  const named = neighborhood(all.filter((place) => place.name && place.kind !== 'toilets'));
+  const stations = neighborhood();
 
   const kept = [];
   for (const place of all) {
-    const covered =
-      !place.sure && sure.some((other) => distance(point(place), point(other)) < SAME_SPOT);
+    const covered = !place.sure && sure.near(place, SAME_SPOT).length > 0;
     const repeated =
       place.kind === 'station' &&
-      kept.some(
-        (other) =>
-          other.kind === 'station' &&
-          other.name === place.name &&
-          distance(point(place), point(other)) < SAME_STATION,
-      );
-    if (!covered && !repeated) kept.push(place);
+      stations.near(place, SAME_STATION).some((other) => other.name === place.name);
+    if (covered || repeated) continue;
+    kept.push(place);
+    if (place.kind === 'station') stations.add(place);
   }
 
   for (const place of kept) {
     if (place.name) continue;
     const base = KIND_NAMES[place.kind] || 'CR';
-    const near = named
-      .filter((other) => other !== place)
-      .map((other) => ({ name: other.name, meters: distance(point(place), point(other)) }))
-      .sort((a, b) => a.meters - b.meters)[0];
-    place.name = near && near.meters < NEARBY ? `${base} near ${near.name}` : base;
+    const [closest] = named.near(place, NEARBY);
+    place.name = closest ? `${base} near ${closest.name}` : base;
   }
   return kept.sort((a, b) => a.id.localeCompare(b.id));
 }

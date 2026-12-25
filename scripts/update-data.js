@@ -1,7 +1,8 @@
-// Downloads bathroom locations for Metro Manila from OpenStreetMap and writes
-// data/bathrooms.json. GitHub runs this once a week, so the app itself never
+// Downloads bathroom locations for the Philippines from OpenStreetMap and writes
+// data/index.json plus one small file per area in data/cells/. GitHub runs this once a week, so the app itself never
 // has to call a map server for its list.
-import { writeFile } from 'node:fs/promises';
+import { mkdir, rm, writeFile } from 'node:fs/promises';
+import { cellName } from '../logic.js';
 import { convert } from './convert.js';
 
 // Free servers whose rules allow apps to use them. They are often busy, so the
@@ -12,22 +13,19 @@ const SERVERS = [
 ];
 const ROUNDS = 5;
 const BREAK = 60_000; // milliseconds
-const FEWEST_EXPECTED = 100; // fewer than this means the download went wrong
+const FEWEST_EXPECTED = 5000; // fewer than this means the download went wrong
 
 const QUERY = `
-[out:json][timeout:180];
+[out:json][timeout:180][maxsize:1073741824];
+area["ISO3166-1"="PH"]["boundary"="administrative"]->.country;
 (
-  area["ISO3166-2"="PH-00"];
-  area["name"="Metro Manila"]["boundary"="administrative"];
-)->.manila;
-(
-  nwr["amenity"="toilets"](area.manila);
-  nwr["toilets"="yes"](area.manila);
-  nwr["toilets:access"](area.manila);
-  nwr["shop"="mall"](area.manila);
-  nwr["amenity"="fuel"](area.manila);
-  nwr["railway"="station"](area.manila);
-  nwr["amenity"="bus_station"](area.manila);
+  nwr["amenity"="toilets"](area.country);
+  nwr["toilets"="yes"](area.country);
+  nwr["toilets:access"](area.country);
+  nwr["shop"="mall"](area.country);
+  nwr["amenity"="fuel"](area.country);
+  nwr["railway"="station"](area.country);
+  nwr["amenity"="bus_station"](area.country);
 );
 out center tags;`;
 
@@ -61,11 +59,22 @@ async function downloadFromAny() {
 
 const elements = await downloadFromAny();
 const places = convert(elements);
-const list = places.map((place) => `    ${JSON.stringify(place)}`).join(',\n');
+const cells = {};
+for (const place of places) (cells[cellName(place.lat, place.lon)] ??= []).push(place);
+
+const data = new URL('../data/', import.meta.url);
+await rm(new URL('cells/', data), { recursive: true, force: true });
+await mkdir(new URL('cells/', data), { recursive: true });
+for (const [name, list] of Object.entries(cells)) {
+  const lines = list.map((place) => JSON.stringify(place)).join(',\n');
+  await writeFile(new URL(`cells/${name}.json`, data), `[\n${lines}\n]\n`);
+}
 const updated = new Date().toISOString().slice(0, 10);
-await writeFile(
-  new URL('../data/bathrooms.json', import.meta.url),
-  `{\n  "updated": "${updated}",\n  "places": [\n${list}\n  ]\n}\n`,
-);
+const index = { updated, cells: Object.keys(cells).sort() };
+await writeFile(new URL('index.json', data), `${JSON.stringify(index)}\n`);
+
 const sure = places.filter((place) => place.sure).length;
-console.log(`Saved ${places.length} places: ${sure} known CRs, ${places.length - sure} likely ones`);
+console.log(
+  `Saved ${places.length} places in ${index.cells.length} files: ` +
+    `${sure} known CRs, ${places.length - sure} likely ones`,
+);

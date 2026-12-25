@@ -1,7 +1,7 @@
 {
   "name": "Nasaan Ang CR",
   "short_name": "Nasaan Ang CR",
-  "description": "Find the closest public bathroom in Metro Manila.",
+  "description": "Find the closest public bathroom in the Philippines.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#ffc800",

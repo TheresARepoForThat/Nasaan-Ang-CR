@@ -1,6 +1,8 @@
 # Nasaan Ang CR
 
-Need a bathroom in Metro Manila? This points you to the closest one. Free, no account, no ads.
+*Tagalog for "Where's the bathroom?"*
+
+Need a bathroom in the Philippines? This points you to the closest one. Free, no account, no ads.
 
 **[Open the app](https://theresarepoforthat.github.io/Nasaan-Ang-CR/)**
 
@@ -39,9 +41,9 @@ npm run update-data  # download the bathroom list again
 | `app.js` | The screen, map, location and compass |
 | `logic.js` | Distances, opening hours and ranking |
 | `store.js` | Saves answers; swap this for a shared database later |
-| `scripts/` | Builds `data/bathrooms.json` from OpenStreetMap |
+| `scripts/` | Builds the list in `data/` from OpenStreetMap |
 
-GitHub updates the list every week (`.github/workflows/update-data.yml`).
+The list is split into small files by area, so phones only download what's near them. GitHub updates it every week (`.github/workflows/update-data.yml`).
 
 ## Credits and licenses
 

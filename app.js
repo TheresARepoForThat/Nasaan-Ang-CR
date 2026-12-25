@@ -1,16 +1,21 @@
 import {
-  bearing, formatClock, formatDistance, openStatus, rank, walkingMinutes, withAnswers,
+  bearing, cellsAround, formatClock, formatDistance, openStatus, rank, walkingMinutes, withAnswers,
 } from './logic.js';
 import { loadAnswers, saveAnswer } from './store.js';
 
 /* ---------- Settings ---------- */
 const HOW_MANY = 8; // places shown at once
-const MANILA = L.latLngBounds([14.33, 120.88], [14.8, 121.16]);
+const PHILIPPINES = L.latLngBounds([4.4, 116.7], [21.3, 126.8]);
+const REACHES = [0.25, 0.75, 1.5]; // degrees: how far to look, wider when little is near
+const METERS_PER_DEGREE = 103000; // the least a degree measures anywhere in the country
+const WALKABLE = 3000; // meters
+const PICK_ZOOM = 12; // a tap from further out is too rough, so it zooms in first
 const TILES = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
 const DEMO = new URLSearchParams(location.search).has('demo') || window.CR_DEMO === true;
 
 /* ---------- What is going on right now ---------- */
-let data = null; // the bathroom list, once loaded
+let index = null; // which areas have a list, once loaded
+const areas = new Map(); // area name to its places, or to a promise while loading
 let from = null; // where the person is, as [lat, lon]
 let following = false; // true while GPS moves "from"
 let watchId = null;
@@ -73,8 +78,8 @@ function facts(place) {
 }
 
 /* ---------- Map ---------- */
-const map = L.map('map', { zoomControl: false, maxBounds: MANILA.pad(0.5), minZoom: 10 });
-map.fitBounds(MANILA);
+const map = L.map('map', { zoomControl: false, maxBounds: PHILIPPINES.pad(0.5), minZoom: 4 });
+map.fitBounds(PHILIPPINES);
 L.tileLayer(TILES, {
   maxZoom: 19,
   attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
@@ -85,6 +90,11 @@ new ResizeObserver(() => map.invalidateSize()).observe($('#map'));
 
 map.on('click', (event) => {
   if (!picking) return;
+  if (map.getZoom() < PICK_ZOOM) {
+    map.setView(event.latlng, Math.min(map.getZoom() + 4, PICK_ZOOM));
+    $('#pick').textContent = 'Closer: tap again';
+    return;
+  }
   stopFollowing();
   setPicking(false);
   moveTo([event.latlng.lat, event.latlng.lng], { fit: true });
@@ -127,7 +137,7 @@ function drawPins(places, chosen) {
 }
 
 /* ---------- The yellow sign ---------- */
-function showStart(message = 'Find the closest public bathroom in Metro Manila. Free, no account.') {
+function showStart(message = 'Find the closest public bathroom in the Philippines. Free, no account.') {
   $('#sign').replaceChildren(
     el('h1', {}, 'Nasaan Ang CR'),
     el('h2', { class: 'start' }, 'Need a CR?'),
@@ -162,7 +172,8 @@ function turnArrow(place) {
 
 function showAnswer(place, isClosest) {
   const { value, unit } = formatDistance(place.meters);
-  const walk = `About ${walkingMinutes(place.meters)} min walk`;
+  const near = place.meters <= WALKABLE;
+  const walk = near ? `About ${walkingMinutes(place.meters)} min walk` : 'Too far to walk';
   $('#sign').replaceChildren(
     el(
       'div',
@@ -188,7 +199,7 @@ function showAnswer(place, isClosest) {
         class: 'go',
         target: '_blank',
         rel: 'noopener',
-        href: `https://www.google.com/maps/dir/?api=1&destination=${place.lat},${place.lon}&travelmode=walking`,
+        href: `https://www.google.com/maps/dir/?api=1&destination=${place.lat},${place.lon}${near ? '&travelmode=walking' : ''}`,
       },
       'Take me there',
     ),
@@ -214,7 +225,7 @@ function answer(place, question, value) {
     fitNext = true;
     offerUndo(`Hid ${place.name}.`, () => answer(place, 'here', null));
   }
-  render();
+  update();
 }
 
 function showDetails(place) {
@@ -259,15 +270,68 @@ function choose(id) {
 
 let shownPlace = null;
 
-function render() {
-  if (!data || !from) return;
-  $('#filters').hidden = false;
+function loadArea(name) {
+  if (!areas.has(name)) {
+    const loading = fetch(`data/cells/${name}.json`)
+      .then((response) => {
+        if (!response.ok) throw new Error(response.status);
+        return response.json();
+      })
+      .then((places) => areas.set(name, places))
+      .catch((error) => {
+        areas.delete(name); // so the next try asks again
+        throw error;
+      });
+    areas.set(name, loading);
+  }
+  return areas.get(name);
+}
+
+const loadedPlaces = () => [...areas.values()].filter(Array.isArray).flat();
+
+function rankLoaded() {
   const answers = loadAnswers();
-  const ranked = rank(
-    data.places.map((place) => withAnswers(place, answers[place.id])),
+  return rank(
+    loadedPlaces().map((place) => withAnswers(place, answers[place.id])),
     from,
     [...filters],
   );
+}
+
+// Downloads the areas around the person, wider and wider until there is enough
+// to show, then draws the screen. Only the newest call gets to draw.
+let newest = 0;
+async function update() {
+  if (!index || !from) return;
+  const call = (newest += 1);
+  const enough = filters.size ? 1 : HOW_MANY;
+  for (const reach of REACHES) {
+    const missing = cellsAround(from, reach).filter(
+      (name) => index.cells.includes(name) && !Array.isArray(areas.get(name)),
+    );
+    if (missing.length) {
+      try {
+        await Promise.all(missing.map(loadArea));
+      } catch {
+        if (call !== newest) return;
+        if (!rankLoaded().length) {
+          showMessage('No connection', 'The list for this area could not be loaded.', 'Try again', update);
+          return;
+        }
+        notice('Bad connection, so closer CRs may be missing.');
+        break;
+      }
+      if (call !== newest) return;
+    }
+    const covered = reach * METERS_PER_DEGREE;
+    if (rankLoaded().filter((place) => place.meters <= covered).length >= enough) break;
+  }
+  render();
+}
+
+function render() {
+  $('#filters').hidden = false;
+  const ranked = rankLoaded();
   $('#add-missing').href =
     `https://www.openstreetmap.org/note/new#map=19/${from[0].toFixed(5)}/${from[1].toFixed(5)}`;
 
@@ -276,8 +340,8 @@ function render() {
     pins.clearLayers();
     $('#details').hidden = true;
     $('#list').replaceChildren();
-    if (!data.places.length) {
-      showMessage('No list yet', 'The bathroom list has not been downloaded yet. Please check back soon.');
+    if (!filters.size) {
+      showMessage('None near here', 'The map has no CRs around this spot. Tap "Pick a spot" to look somewhere else.');
     } else {
       showMessage('Nothing matches', 'Many CRs are missing details, so try fewer filters.', 'Clear filters', clearFilters);
     }
@@ -313,7 +377,7 @@ function render() {
 function clearFilters() {
   filters.clear();
   for (const button of $('#filters').children) button.setAttribute('aria-pressed', false);
-  render();
+  update();
 }
 
 $('#filters').addEventListener('click', (event) => {
@@ -324,7 +388,7 @@ $('#filters').addEventListener('click', (event) => {
   button.setAttribute('aria-pressed', filters.has(name));
   chosenId = null;
   fitNext = true;
-  render();
+  update();
 });
 
 /* ---------- Where is the person? ---------- */
@@ -337,11 +401,11 @@ function moveTo(point, { fit = false } = {}) {
   notice(
     DEMO
       ? 'Demo: these places are made up.'
-      : MANILA.contains(point)
+      : PHILIPPINES.contains(point)
         ? ''
-        : 'You look to be outside Metro Manila. Tap "Pick a spot" to look around there.',
+        : 'You look to be outside the Philippines. Tap "Pick a spot" to look around there.',
   );
-  render();
+  update();
 }
 
 function stopFollowing() {
@@ -352,7 +416,7 @@ function stopFollowing() {
 
 function findMe() {
   listenToCompass(); // iPhones only allow asking for this right after a tap
-  if (DEMO) return moveTo(data.start, { fit: true });
+  if (DEMO) return moveTo(index.start, { fit: true });
   if (!navigator.geolocation) return locationFailed({});
   stopFollowing();
   showMessage('Looking for you', 'If your phone asks, allow it to use your location.');
@@ -410,16 +474,17 @@ addEventListener('click', () => {
 async function start() {
   showStart();
   try {
-    const response = await fetch(DEMO ? 'data/demo.json' : 'data/bathrooms.json');
+    const response = await fetch(DEMO ? 'data/demo.json' : 'data/index.json');
     if (!response.ok) throw new Error(response.status);
-    data = await response.json();
+    index = await response.json();
+    if (DEMO) areas.set('demo', index.places);
   } catch {
     showMessage('No connection', 'The bathroom list could not be loaded.', 'Try again', () => location.reload());
     return;
   }
-  $('#freshness').textContent = data.updated ? `List updated ${data.updated}.` : '';
-  if (DEMO) return moveTo(data.start, { fit: true });
-  render(); // in case a spot was picked while the list was loading
+  $('#freshness').textContent = index.updated ? `List updated ${index.updated}.` : '';
+  if (DEMO) return moveTo(index.start, { fit: true });
+  update(); // in case a spot was picked while the list was loading
 
   // Skip the start screen for people who already said yes to location.
   const permission = await navigator.permissions?.query({ name: 'geolocation' }).catch(() => null);
