@@ -171,7 +171,7 @@ function turnArrow(place) {
   $('#arrow-note').textContent = heading === null ? 'Up is north' : 'Go this way';
 }
 
-function showAnswer(place, isClosest) {
+function showAnswer(place, isBest) {
   const { value, unit } = formatDistance(place.meters);
   const near = place.meters <= WALKABLE;
   const walk = near ? `About ${walkingMinutes(place.meters)} min walk` : 'Too far to walk';
@@ -180,11 +180,11 @@ function showAnswer(place, isClosest) {
       'div',
       { class: 'bar' },
       el('h1', {}, 'Nasaan Ang CR'),
-      isClosest
+      isBest
         ? following || DEMO
           ? null
           : el('button', { class: 'text-button', type: 'button', onclick: findMe }, 'Use my location')
-        : el('button', { class: 'text-button', type: 'button', onclick: () => choose(null) }, 'Back to closest'),
+        : el('button', { class: 'text-button', type: 'button', onclick: () => choose(null) }, 'Back to best pick'),
     ),
     el(
       'div',

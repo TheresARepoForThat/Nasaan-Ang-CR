@@ -153,12 +153,23 @@ const FILTERS = {
   sure: (place) => place.sure === true,
 };
 
-/** Closest places first. Drops places that are closed now or reported gone. */
+/**
+ * How far a place feels. A wrong guess costs a second walk, so a guess counts
+ * as 150 m plus 30% farther than it is, but never more than 500 m farther.
+ */
+function effort({ sure, meters }) {
+  return sure ? meters : meters + Math.min(150 + meters * 0.3, 500);
+}
+
+/**
+ * Best places first: the closest, except that a known CR beats a guess that is
+ * only a little closer. Drops places that are closed now or reported gone.
+ */
 export function rank(places, from, filters = [], date = new Date()) {
   return places
     .filter((place) => !place.gone)
     .filter((place) => openStatus(place.hours, date)?.open !== false)
     .filter((place) => filters.every((name) => FILTERS[name](place, date)))
     .map((place) => ({ ...place, meters: distance(from, [place.lat, place.lon]) }))
-    .sort((a, b) => a.meters - b.meters);
+    .sort((a, b) => effort(a) - effort(b));
 }

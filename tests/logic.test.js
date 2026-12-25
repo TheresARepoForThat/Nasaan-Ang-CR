@@ -72,3 +72,12 @@ test('areas around a point', () => {
   assert.deepEqual(cellsAround([14.75, 121.25], 0.1), ['29_242']);
   assert.deepEqual(cellsAround([14.6, 121.04], 0.25), ['28_241', '28_242', '29_241', '29_242']);
 });
+
+test('a known CR beats a guess that is only a little closer', () => {
+  const north = (id, meters, sure) => ({ id, lat: 14.6 + meters / 111195, lon: 121, sure });
+  const first = (...places) => rank(places, [14.6, 121])[0].id;
+  assert.equal(first(north('guess', 100, false), north('known', 250, true)), 'known');
+  assert.equal(first(north('guess', 100, false), north('known', 400, true)), 'guess');
+  assert.equal(first(north('guess', 5000, false), north('known', 5400, true)), 'known');
+  assert.equal(first(north('guess', 5000, false), north('known', 5700, true)), 'guess');
+});

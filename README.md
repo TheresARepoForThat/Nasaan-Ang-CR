@@ -20,7 +20,7 @@ Open the app's website, then:
 Mostly, but check before you run.
 
 - **Known CRs** are marked as bathrooms on OpenStreetMap, a map anyone can edit.
-- **Likely CRs** are malls, gas stations, train stations and bus terminals. They usually have one, and the app says when it is only guessing.
+- **Likely CRs** are malls, gas stations, train stations and bus terminals. They usually have one, and the app says when it is only guessing. A known CR comes first when it's only a little farther than a guess.
 - Been there? Tap Yes or No to confirm it. For now your answers stay on your own phone.
 - One missing? Use "Add a missing CR" at the bottom of the app.
 
