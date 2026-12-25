@@ -1,6 +1,6 @@
 {
-  "name": "Nearest CR",
-  "short_name": "Nearest CR",
+  "name": "Nasaan Ang CR",
+  "short_name": "Nasaan Ang CR",
   "description": "Find the closest public bathroom in Metro Manila.",
   "start_url": "./",
   "display": "standalone",

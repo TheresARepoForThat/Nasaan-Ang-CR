@@ -7,7 +7,7 @@ import { loadAnswers, saveAnswer } from './store.js';
 const HOW_MANY = 8; // places shown at once
 const MANILA = L.latLngBounds([14.33, 120.88], [14.8, 121.16]);
 const TILES = 'https://tile.openstreetmap.org/{z}/{x}/{y}.png';
-const DEMO = new URLSearchParams(location.search).has('demo') || window.NEAREST_CR_DEMO === true;
+const DEMO = new URLSearchParams(location.search).has('demo') || window.CR_DEMO === true;
 
 /* ---------- What is going on right now ---------- */
 let data = null; // the bathroom list, once loaded
@@ -129,7 +129,7 @@ function drawPins(places, chosen) {
 /* ---------- The yellow sign ---------- */
 function showStart(message = 'Find the closest public bathroom in Metro Manila. Free, no account.') {
   $('#sign').replaceChildren(
-    el('h1', {}, 'Nearest CR'),
+    el('h1', {}, 'Nasaan Ang CR'),
     el('h2', { class: 'start' }, 'Need a CR?'),
     el('p', {}, message),
     el('button', { class: 'go', type: 'button', onclick: findMe }, 'Find the closest one'),
@@ -138,7 +138,7 @@ function showStart(message = 'Find the closest public bathroom in Metro Manila. 
 
 function showMessage(title, message, button, action) {
   $('#sign').replaceChildren(
-    el('h1', {}, 'Nearest CR'),
+    el('h1', {}, 'Nasaan Ang CR'),
     el('h2', { class: 'start' }, title),
     el('p', {}, message),
     button ? el('button', { class: 'go', type: 'button', onclick: action }, button) : null,
@@ -167,7 +167,7 @@ function showAnswer(place, isClosest) {
     el(
       'div',
       { class: 'bar' },
-      el('h1', {}, 'Nearest CR'),
+      el('h1', {}, 'Nasaan Ang CR'),
       isClosest
         ? following || DEMO
           ? null

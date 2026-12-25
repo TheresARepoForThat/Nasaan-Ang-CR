@@ -34,7 +34,7 @@ out center tags;`;
 async function download(server) {
   const response = await fetch(server, {
     method: 'POST',
-    headers: { 'User-Agent': 'Nearest-CR weekly data update' },
+    headers: { 'User-Agent': 'Nasaan-Ang-CR weekly data update' },
     body: new URLSearchParams({ data: QUERY }),
     signal: AbortSignal.timeout(200_000),
   });

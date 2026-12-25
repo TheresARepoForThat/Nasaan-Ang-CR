@@ -1,6 +1,8 @@
 // Keeps the app and its bathroom list working with bad signal.
 // Tries the internet first and falls back to the saved copy.
-const CACHE = 'nearest-cr-v1';
+const CACHE = 'nasaan-ang-cr-v1';
+// This address is shared with other apps, so only ever delete our own caches.
+const OURS = /^(nasaan-ang|nearest)-cr-/; // the app was called Nearest CR at first
 const FILES = [
   './', 'style.css', 'app.js', 'logic.js', 'store.js', 'data/bathrooms.json', 'manifest.webmanifest',
   'vendor/leaflet/leaflet.js', 'vendor/leaflet/leaflet.css',
@@ -15,7 +17,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
-      .then((names) => Promise.all(names.filter((name) => name.startsWith('nearest-cr-') && name !== CACHE).map((name) => caches.delete(name))))
+      .then((names) => Promise.all(names.filter((name) => OURS.test(name) && name !== CACHE).map((name) => caches.delete(name))))
       .then(() => self.clients.claim()),
   );
 });

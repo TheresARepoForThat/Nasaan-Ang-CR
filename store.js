@@ -2,6 +2,7 @@
 // To share answers between people, replace these two functions with calls to a
 // shared database. Nothing else in the app touches storage.
 
+// The app's first name. Changing this would lose the answers people already saved.
 const KEY = 'nearest-cr-answers';
 
 /** { [placeId]: { here, free, bidet, clean } }, each true, false or missing. */

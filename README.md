@@ -1,8 +1,8 @@
-# Nearest CR
+# Nasaan Ang CR
 
 Need a bathroom in Metro Manila? This points you to the closest one. Free, no account, no ads.
 
-**[Open the app](https://theresarepoforthat.github.io/Nearest-CR/)**
+**[Open the app](https://theresarepoforthat.github.io/Nasaan-Ang-CR/)**
 
 It shows how far the CR is and which way to walk. "Take me there" opens walking directions.
 
