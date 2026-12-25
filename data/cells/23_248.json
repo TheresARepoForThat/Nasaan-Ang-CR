@@ -1,0 +1,15 @@
+[
+{"id":"n6236645385","lat":11.55984,"lon":124.39259,"name":"Duptours Terminal","kind":"terminal","sure":false},
+{"id":"n6880048085","lat":11.735,"lon":124.03861,"name":"Port of Esperanza","kind":"terminal","sure":false},
+{"id":"n9797801321","lat":11.87914,"lon":124.05194,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n9797801322","lat":11.87376,"lon":124.05395,"name":"FilOil","kind":"fuel","sure":false},
+{"id":"n9797801323","lat":11.88528,"lon":124.04794,"name":"Fuel Express","kind":"fuel","sure":false},
+{"id":"w246178126","lat":11.55961,"lon":124.40099,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w246178127","lat":11.55943,"lon":124.40163,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w246439150","lat":11.56287,"lon":124.39437,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w314803366","lat":11.56326,"lon":124.39399,"name":"Star Oil","kind":"fuel","sure":false},
+{"id":"w341095378","lat":11.56087,"lon":124.39172,"name":"Naval Mall","kind":"mall","sure":false},
+{"id":"w341095379","lat":11.56073,"lon":124.39144,"name":"Bus and Van Terminal","kind":"terminal","sure":false},
+{"id":"w685784051","lat":11.76638,"lon":124.2641,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w685784052","lat":11.76642,"lon":124.26413,"name":"Public CR","kind":"toilets","sure":true}
+]

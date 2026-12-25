@@ -1,0 +1,10 @@
+[
+{"id":"n12811292302","lat":11.55672,"lon":123.16018,"name":"Public CR near Ceres Liner - Carles Terminal","kind":"toilets","sure":true},
+{"id":"n12811302501","lat":11.55947,"lon":123.34648,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n3739779425","lat":11.55736,"lon":123.16005,"name":"Ceres Liner - Carles Terminal","kind":"terminal","sure":false},
+{"id":"n3739796025","lat":11.55694,"lon":123.16007,"name":"Bancal Public Toilet","kind":"toilets","sure":true},
+{"id":"n3744353920","lat":11.55738,"lon":123.16025,"name":"Bancal Petron Station","kind":"fuel","sure":false},
+{"id":"w1458248732","lat":11.55853,"lon":123.15449,"name":"Carles Public Transport Terminal","kind":"terminal","sure":false},
+{"id":"w370742195","lat":11.55698,"lon":123.15938,"name":"Motorcycle Terminal","kind":"terminal","sure":false},
+{"id":"w877768078","lat":11.5694,"lon":123.13042,"name":"Energize","kind":"fuel","sure":false}
+]

@@ -1,0 +1,20 @@
+[
+{"id":"n11468173520","lat":15.03659,"lon":121.08566,"name":"Public CR","kind":"toilets","sure":true,"customers":true},
+{"id":"n13673355340","lat":15.47499,"lon":121.01582,"name":"Kokey Gas Station","kind":"fuel","sure":false},
+{"id":"n13673355341","lat":15.48205,"lon":121.00961,"name":"Fueltech Gas Station","kind":"fuel","sure":false},
+{"id":"n13900861696","lat":15.391,"lon":121.38948,"name":"Up Fuel","kind":"fuel","sure":false},
+{"id":"n2881630100","lat":15.17057,"lon":121.08284,"name":"Public CR","kind":"toilets","sure":true,"free":false},
+{"id":"n3221202293","lat":15.38214,"lon":121.39492,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n3221203224","lat":15.38693,"lon":121.39359,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n4379957966","lat":15.45611,"lon":121.33863,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n4579126994","lat":15.34974,"lon":121.05839,"name":"Baliwag Bus Station","kind":"terminal","sure":false},
+{"id":"n6357392385","lat":15.35106,"lon":121.00435,"name":"Energas fuel station","kind":"fuel","sure":false,"hours":"24/7"},
+{"id":"w1021827813","lat":15.49556,"lon":121.00981,"name":"CR near Total","kind":"other","sure":true},
+{"id":"w1021827823","lat":15.49429,"lon":121.00667,"name":"CR near Shell","kind":"other","sure":true},
+{"id":"w1148895904","lat":15.16484,"lon":121.03521,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w120698375","lat":15.49813,"lon":121.01688,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1492052272","lat":15.48202,"lon":121.00958,"name":"Gas station near Fueltech Gas Station","kind":"fuel","sure":false},
+{"id":"w1492052273","lat":15.47497,"lon":121.01582,"name":"Gas station near Kokey Gas Station","kind":"fuel","sure":false},
+{"id":"w242570854","lat":15.45437,"lon":121.33844,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w435948204","lat":15.44853,"lon":121.08189,"name":"Petron","kind":"fuel","sure":false}
+]

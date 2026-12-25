@@ -1,0 +1,20 @@
+[
+{"id":"n13579856601","lat":9.14716,"lon":124.79739,"name":"Gas station near Jetti","kind":"fuel","sure":false},
+{"id":"n13579856701","lat":9.09066,"lon":124.7546,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"n2180141565","lat":9.22634,"lon":124.68844,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4533239589","lat":9.25383,"lon":124.71595,"name":"Transport Terminal","kind":"terminal","sure":false},
+{"id":"n5630476523","lat":9.17668,"lon":124.67999,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w1001613995","lat":9.24712,"lon":124.72357,"name":"Jetti","kind":"fuel","sure":false},
+{"id":"w1025436637","lat":9.00397,"lon":124.84508,"name":"Petron","kind":"fuel","sure":true},
+{"id":"w1026275701","lat":9.14758,"lon":124.79691,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w1026275703","lat":9.147,"lon":124.79749,"name":"Jetti","kind":"fuel","sure":false},
+{"id":"w1312935467","lat":9.25343,"lon":124.71566,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w1327818271","lat":9.17219,"lon":124.82318,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w1443604708","lat":9.2461,"lon":124.66922,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1444057824","lat":9.10422,"lon":124.72567,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w242959085","lat":9.24535,"lon":124.72986,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w314671238","lat":9.20656,"lon":124.77516,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w406121752","lat":9.12577,"lon":124.67342,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w407602962","lat":9.25203,"lon":124.71567,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w407624153","lat":9.24841,"lon":124.71949,"name":"Caltex","kind":"fuel","sure":true}
+]

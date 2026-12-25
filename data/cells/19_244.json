@@ -1,0 +1,10 @@
+[
+{"id":"n13518302722","lat":9.74895,"lon":122.40006,"name":"Ceres Terminal in 2025","kind":"terminal","sure":false},
+{"id":"n3250161061","lat":9.77182,"lon":122.43414,"name":"Bacolod-Sipalay","kind":"terminal","sure":false},
+{"id":"n6440009237","lat":9.7741,"lon":122.43321,"name":"HIGH V","kind":"fuel","sure":false},
+{"id":"n940516219","lat":9.74949,"lon":122.40072,"name":"Gas station near Ceres Terminal in 2025","kind":"fuel","sure":false},
+{"id":"w1237721273","lat":9.6341,"lon":122.47043,"name":"Seaoil","kind":"fuel","sure":false},
+{"id":"w1237721411","lat":9.63868,"lon":122.47006,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w1354664937","lat":9.5993,"lon":122.46784,"name":"Hinoba-an Ceres Liner Terminal","kind":"terminal","sure":false},
+{"id":"w683647593","lat":9.74859,"lon":122.42072,"name":"Petron Gas Station","kind":"fuel","sure":false}
+]

@@ -1,0 +1,14 @@
+[
+{"id":"n6655134684","lat":8.6772,"lon":117.62501,"name":"Terminal near Caltex","kind":"terminal","sure":false},
+{"id":"n9107553754","lat":8.87372,"lon":117.50055,"name":"Sicud","kind":"terminal","sure":false},
+{"id":"n9107553760","lat":8.87538,"lon":117.50262,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1020168977","lat":8.67562,"lon":117.62867,"name":"Petron","kind":"fuel","sure":true},
+{"id":"w1337946808","lat":8.95198,"lon":117.99351,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w1337946811","lat":8.95317,"lon":117.99425,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1513933409","lat":8.67636,"lon":117.62585,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w463367332","lat":8.78717,"lon":117.8387,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w609501163","lat":8.77794,"lon":117.83735,"name":"Unitop","kind":"mall","sure":false},
+{"id":"w739002270","lat":8.77313,"lon":117.83639,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w953648563","lat":8.78193,"lon":117.83769,"name":"Petron Brooke's Point","kind":"fuel","sure":true},
+{"id":"w953648566","lat":8.77647,"lon":117.83707,"name":"Caltex","kind":"fuel","sure":true}
+]

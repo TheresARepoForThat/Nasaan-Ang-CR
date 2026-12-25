@@ -1,0 +1,12 @@
+[
+{"id":"n11374104935","lat":14.4535,"lon":120.42154,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n14007693191","lat":14.43449,"lon":120.48033,"name":"G Fuel Gasoline Station","kind":"fuel","sure":false},
+{"id":"w1376178189","lat":14.43676,"lon":120.47086,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1444479899","lat":14.4347,"lon":120.48742,"name":"Bataan Transit - Mariveles Terminal","kind":"terminal","sure":false},
+{"id":"w184752601","lat":14.43345,"lon":120.48355,"name":"Bataan Transit Terminal","kind":"terminal","sure":false},
+{"id":"w184763815","lat":14.43405,"lon":120.48646,"name":"Genesis Bus Terminal","kind":"terminal","sure":false},
+{"id":"w184845874","lat":14.43666,"lon":120.48694,"name":"Mariveles Shopping Center","kind":"mall","sure":false},
+{"id":"w348815530","lat":14.43628,"lon":120.49366,"name":"One Source","kind":"fuel","sure":true},
+{"id":"w468976945","lat":14.43581,"lon":120.47362,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w469394484","lat":14.43232,"lon":120.4844,"name":"Green Oil","kind":"fuel","sure":false}
+]

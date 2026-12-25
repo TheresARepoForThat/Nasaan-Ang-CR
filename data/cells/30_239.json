@@ -1,0 +1,22 @@
+[
+{"id":"n10777158517","lat":15.32657,"lon":119.97869,"name":"Blood and Ink","kind":"other","sure":true,"hours":"Mo-Fr 10:00-17:00"},
+{"id":"n2198183389","lat":15.43269,"lon":119.90678,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1023462615","lat":15.34306,"lon":119.96967,"name":"Phoenix","kind":"fuel","sure":false},
+{"id":"w1072542231","lat":15.3284,"lon":119.97135,"name":"Caltex","kind":"fuel","sure":false,"hours":"24/7"},
+{"id":"w1080703682","lat":15.33657,"lon":119.96618,"name":"BLC Gas Station","kind":"fuel","sure":false},
+{"id":"w1150930792","lat":15.3421,"lon":119.96966,"name":"Centrum Fuel","kind":"fuel","sure":false},
+{"id":"w1300451348","lat":15.32917,"lon":119.9737,"name":"Iba Town Center","kind":"mall","sure":false},
+{"id":"w1418816765","lat":15.43376,"lon":119.91202,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1418820716","lat":15.42849,"lon":119.90863,"name":"King Fuel","kind":"fuel","sure":false},
+{"id":"w1418820723","lat":15.42867,"lon":119.90853,"name":"Gas station near King Fuel","kind":"fuel","sure":false},
+{"id":"w1418820731","lat":15.42929,"lon":119.90825,"name":"PTT Station","kind":"fuel","sure":false},
+{"id":"w311067441","lat":15.32816,"lon":119.97372,"name":"BHF Metropolis","kind":"mall","sure":false,"hours":"Mo-Su 07:00-20:00"},
+{"id":"w427582247","lat":15.31977,"lon":119.98834,"name":"Petron","kind":"fuel","sure":true},
+{"id":"w427582312","lat":15.32106,"lon":119.98684,"name":"PTT","kind":"fuel","sure":false},
+{"id":"w427582388","lat":15.32035,"lon":119.98726,"name":"Gas station near CSI Mall","kind":"fuel","sure":false},
+{"id":"w427587830","lat":15.31535,"lon":119.99321,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w849062856","lat":15.32028,"lon":119.98649,"name":"CSI Mall","kind":"mall","sure":false,"hours":"Mo-Su 09:00-18:00"},
+{"id":"w849062869","lat":15.3214,"lon":119.9858,"name":"Phoenix","kind":"fuel","sure":false},
+{"id":"w849064041","lat":15.32893,"lon":119.97281,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w849064043","lat":15.3285,"lon":119.97335,"name":"Starport","kind":"fuel","sure":false}
+]

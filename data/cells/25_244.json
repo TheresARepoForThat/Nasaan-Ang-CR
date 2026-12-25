@@ -1,0 +1,17 @@
+[
+{"id":"n1762005665","lat":12.58119,"lon":122.00126,"name":"Gasoline Outlet","kind":"fuel","sure":false},
+{"id":"n1762005666","lat":12.61081,"lon":122.03292,"name":"Gasoline Outlet","kind":"fuel","sure":false},
+{"id":"n1762083731","lat":12.52407,"lon":122.00859,"name":"Gasoline Outlet","kind":"fuel","sure":false},
+{"id":"n1762083732","lat":12.56451,"lon":122.00148,"name":"Gasoline Outlet","kind":"fuel","sure":false},
+{"id":"n1762083733","lat":12.56571,"lon":122.00171,"name":"Gasoline Outlet","kind":"fuel","sure":false},
+{"id":"n1762083748","lat":12.51415,"lon":122.02194,"name":"RGS Store (Gasoline Outlet)","kind":"fuel","sure":false},
+{"id":"n693191154","lat":12.5782,"lon":122.25936,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n7252032586","lat":12.57694,"lon":122.26893,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w1049484539","lat":12.61789,"lon":122.06483,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1243137653","lat":12.57946,"lon":122.27027,"name":"JNBER Gasoline Station","kind":"fuel","sure":false},
+{"id":"w1311731828","lat":12.93986,"lon":122.09614,"name":"Petromaxx","kind":"fuel","sure":false},
+{"id":"w1488640554","lat":12.56722,"lon":122.13282,"name":"Mall near San Agustin Shopping Center","kind":"mall","sure":false},
+{"id":"w1490172019","lat":12.56645,"lon":122.13345,"name":"Bus and Jeepney Terminal Building","kind":"terminal","sure":false},
+{"id":"w1490172022","lat":12.56693,"lon":122.13346,"name":"Public CR near San Agustin Shopping Center","kind":"toilets","sure":true},
+{"id":"w1495910066","lat":12.56648,"lon":122.13279,"name":"Public CR near San Agustin Shopping Center","kind":"toilets","sure":true}
+]

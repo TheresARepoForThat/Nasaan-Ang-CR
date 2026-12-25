@@ -1,0 +1,11 @@
+[
+{"id":"n10733966883","lat":10.81795,"lon":119.49875,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"n10734076478","lat":10.81626,"lon":119.49876,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n12253935374","lat":10.52896,"lon":119.25422,"name":"Phoenix","kind":"fuel","sure":false},
+{"id":"n3415401712","lat":10.81739,"lon":119.49932,"name":"Public CR near Taytay Van&Bus Transport Terminal","kind":"toilets","sure":true},
+{"id":"n9164773402","lat":10.53862,"lon":119.27721,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n9164773413","lat":10.61107,"lon":119.32568,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1376066764","lat":10.81536,"lon":119.49394,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w183171585","lat":10.68073,"lon":119.45463,"name":"Fil Oil","kind":"fuel","sure":false},
+{"id":"w597179368","lat":10.53123,"lon":119.25438,"name":"Filoil","kind":"fuel","sure":false}
+]

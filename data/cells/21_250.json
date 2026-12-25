@@ -1,0 +1,17 @@
+[
+{"id":"n3402017044","lat":10.95924,"lon":125.03095,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1146254802","lat":10.52677,"lon":125.16132,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1206564341","lat":10.91596,"lon":125.02431,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w1258135318","lat":10.95182,"lon":125.0293,"name":"Gas station near Shell Gasoline Station","kind":"fuel","sure":false},
+{"id":"w1262595277","lat":10.95333,"lon":125.02957,"name":"Dragon Oil","kind":"fuel","sure":false},
+{"id":"w247427810","lat":10.74534,"lon":125.01133,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w248647877","lat":10.90624,"lon":125.00743,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w284975871","lat":10.95182,"lon":125.0293,"name":"Shell Gasoline Station","kind":"fuel","sure":false},
+{"id":"w290070223","lat":10.95378,"lon":125.03307,"name":"Dulag Shell Station","kind":"fuel","sure":false},
+{"id":"w314802042","lat":10.90378,"lon":125.00636,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w650903658","lat":10.52848,"lon":125.16151,"name":"Silago Bus Terminal","kind":"terminal","sure":false},
+{"id":"w650903665","lat":10.52637,"lon":125.16133,"name":"Star Oil","kind":"fuel","sure":false},
+{"id":"w819700806","lat":10.95521,"lon":125.03014,"name":"Flying V","kind":"fuel","sure":false},
+{"id":"w820845133","lat":10.74133,"lon":125.01317,"name":"Abuyog Transport Terminal","kind":"terminal","sure":false},
+{"id":"w827151510","lat":10.7509,"lon":125.00253,"name":"Shell","kind":"fuel","sure":false}
+]

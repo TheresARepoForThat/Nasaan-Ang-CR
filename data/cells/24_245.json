@@ -1,0 +1,14 @@
+[
+{"id":"n11915888210","lat":12.48279,"lon":122.55022,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n1758592933","lat":12.48998,"lon":122.53564,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n1758592970","lat":12.49058,"lon":122.53621,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n1761022197","lat":12.49605,"lon":122.50239,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n1763097400","lat":12.49387,"lon":122.52819,"name":"Gasoline Outlet","kind":"fuel","sure":false},
+{"id":"n4681108489","lat":12.37033,"lon":122.68627,"name":"ECO OIL","kind":"fuel","sure":false},
+{"id":"w1057795283","lat":12.3715,"lon":122.68554,"name":"SGD Fuel","kind":"fuel","sure":false,"hours":"Mo-Su 06:00-18:00"},
+{"id":"w1564448374","lat":12.36387,"lon":122.68517,"name":"Petromaxx Fuel Station","kind":"fuel","sure":false},
+{"id":"w1564706747","lat":12.37033,"lon":122.68634,"name":"EcoOil","kind":"fuel","sure":false},
+{"id":"w1566474634","lat":12.36747,"lon":122.68535,"name":"Speed Max Gas Station","kind":"fuel","sure":false},
+{"id":"w1566491615","lat":12.36968,"lon":122.6882,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w834283161","lat":12.49346,"lon":122.52817,"name":"Gas station near Gasoline Outlet","kind":"fuel","sure":false}
+]

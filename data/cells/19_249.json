@@ -1,0 +1,8 @@
+[
+{"id":"n10760286779","lat":9.74843,"lon":124.57831,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"n10760756145","lat":9.74231,"lon":124.57601,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n13518302312","lat":9.74217,"lon":124.57349,"name":"Bus station","kind":"terminal","sure":false},
+{"id":"w719677393","lat":9.74185,"lon":124.57247,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w757103125","lat":9.74083,"lon":124.57059,"name":"AM Gasoline Station","kind":"fuel","sure":false},
+{"id":"w992947321","lat":9.98348,"lon":124.56358,"name":"CR","kind":"other","sure":true}
+]

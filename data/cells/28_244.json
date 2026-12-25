@@ -1,0 +1,11 @@
+[
+{"id":"n12816598511","lat":14.18712,"lon":122.39447,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n12816607384","lat":14.17835,"lon":122.39168,"name":"Sunshine Gasoline","kind":"fuel","sure":false},
+{"id":"n12816607385","lat":14.18811,"lon":122.39448,"name":"Shell","kind":"fuel","sure":false},
+{"id":"n2626736357","lat":14.0688,"lon":122.37745,"name":"Public CR","kind":"toilets","sure":true,"free":false},
+{"id":"n2855310413","lat":14.1846,"lon":122.39391,"name":"Superlines Santa Elena Terminal","kind":"terminal","sure":false},
+{"id":"n7343474885","lat":14.32824,"lon":122.49609,"name":"Superlines Capalonga Terminal","kind":"terminal","sure":false},
+{"id":"r13498173","lat":14.07433,"lon":122.37359,"name":"VLARS Gas Station","kind":"fuel","sure":true},
+{"id":"w1007892182","lat":14.07396,"lon":122.37327,"name":"B/L VLARS Gas Station","kind":"fuel","sure":true},
+{"id":"w619402873","lat":14.18411,"lon":122.39389,"name":"Shell","kind":"fuel","sure":false}
+]

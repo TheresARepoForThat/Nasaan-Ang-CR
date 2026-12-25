@@ -1,0 +1,15 @@
+[
+{"id":"n10734247171","lat":10.31254,"lon":119.32286,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"n12528682101","lat":10.42195,"lon":119.19868,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n14503166402","lat":10.31728,"lon":119.34173,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1065752151","lat":10.41213,"lon":119.17703,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w1355446222","lat":10.40911,"lon":119.17792,"name":"Port Barton Terminal","kind":"terminal","sure":false},
+{"id":"w1390479485","lat":10.39925,"lon":119.15246,"name":"Public CR","kind":"toilets","sure":true,"free":true},
+{"id":"w171780719","lat":10.32067,"lon":119.34424,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w183008079","lat":10.32815,"lon":119.34406,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w359025295","lat":10.31622,"lon":119.34471,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w404704160","lat":10.31961,"lon":119.34184,"name":"Public Transport Area","kind":"terminal","sure":false},
+{"id":"w760435883","lat":10.41278,"lon":119.17792,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w904363741","lat":10.31728,"lon":119.34196,"name":"Gas station near Petron","kind":"fuel","sure":false},
+{"id":"w904364935","lat":10.31756,"lon":119.33825,"name":"Gas station","kind":"fuel","sure":false}
+]

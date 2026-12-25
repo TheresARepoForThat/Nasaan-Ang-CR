@@ -1,0 +1,9 @@
+[
+{"id":"n2184976150","lat":7.02339,"lon":126.36333,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4134680789","lat":7.31764,"lon":126.12854,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1258527016","lat":7.31812,"lon":126.13068,"name":"Gas station near Petron","kind":"fuel","sure":false},
+{"id":"w208187671","lat":7.11078,"lon":126.481,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w622951250","lat":7.3181,"lon":126.12937,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w655569628","lat":7.31925,"lon":126.12576,"name":"Maragusan Public Terminal","kind":"terminal","sure":false},
+{"id":"w975506261","lat":7.02877,"lon":126.44718,"name":"Star Oil","kind":"fuel","sure":false}
+]

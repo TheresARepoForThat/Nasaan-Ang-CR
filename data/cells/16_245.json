@@ -1,0 +1,16 @@
+[
+{"id":"n11180279038","lat":8.10639,"lon":122.75567,"name":"Salug Integrated Bus Terminal","kind":"terminal","sure":false},
+{"id":"n12395493402","lat":8.10775,"lon":122.75809,"name":"Seaoil","kind":"fuel","sure":false},
+{"id":"n13142014697","lat":8.24569,"lon":122.99969,"name":"Gas station near Petron","kind":"fuel","sure":false},
+{"id":"n4561065391","lat":8.01823,"lon":122.6958,"name":"Bajada Gasoline Station","kind":"fuel","sure":false},
+{"id":"w1013914436","lat":8.12024,"lon":122.67876,"name":"Liloy Integrated Bus Terminal","kind":"terminal","sure":false},
+{"id":"w1187195286","lat":8.24422,"lon":122.99917,"name":"Gas station near Petron","kind":"fuel","sure":false},
+{"id":"w1187195315","lat":8.24451,"lon":122.99968,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1193479950","lat":8.23636,"lon":122.99796,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w1427627020","lat":8.0646,"lon":122.51905,"name":"Bajada Gas Station","kind":"fuel","sure":false},
+{"id":"w1427658748","lat":8.0672,"lon":122.52301,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1427659927","lat":8.06391,"lon":122.51878,"name":"Gas station near Bajada Gas Station","kind":"fuel","sure":false},
+{"id":"w1427822561","lat":8.12082,"lon":122.67791,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w1533161795","lat":8.10555,"lon":122.75335,"name":"Caltex","kind":"fuel","sure":false,"hours":"Mo-Su 05:15-05:00"},
+{"id":"w823344341","lat":8.11977,"lon":122.67843,"name":"Gas station near Liloy Integrated Bus Terminal","kind":"fuel","sure":false}
+]

@@ -1,0 +1,15 @@
+[
+{"id":"n10278111513","lat":12.0448,"lon":125.48811,"name":"Phoenix Super LPG","kind":"fuel","sure":false},
+{"id":"n10278150305","lat":12.01866,"lon":125.45672,"name":"Carolina","kind":"fuel","sure":false},
+{"id":"n10278160091","lat":12.0366,"lon":125.47502,"name":"Fuel Express","kind":"fuel","sure":false},
+{"id":"n10970184511","lat":12.03493,"lon":125.48393,"name":"Petro Gazz","kind":"fuel","sure":false},
+{"id":"n4531069290","lat":12.03497,"lon":125.4835,"name":"Dolores Terminal","kind":"terminal","sure":false},
+{"id":"n4531096592","lat":12.03655,"lon":125.47416,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n5276454730","lat":12.03669,"lon":125.47781,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n7285012986","lat":12.1396,"lon":125.44158,"name":"Van grand tours to tacloban","kind":"terminal","sure":false},
+{"id":"n8239459770","lat":12.26546,"lon":125.37256,"name":"EMBIE GASOLINE STATION","kind":"fuel","sure":false},
+{"id":"n8250735984","lat":12.26616,"lon":125.37217,"name":"Petron Gasoline Station","kind":"fuel","sure":false},
+{"id":"w1209953615","lat":12.13989,"lon":125.437,"name":"Terminal","kind":"terminal","sure":false},
+{"id":"w1315260345","lat":12.13253,"lon":125.43606,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w887419182","lat":12.26616,"lon":125.37217,"name":"Petron","kind":"fuel","sure":false}
+]

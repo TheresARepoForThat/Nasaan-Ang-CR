@@ -1,0 +1,14 @@
+[
+{"id":"n12848596186","lat":12.84143,"lon":123.99404,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"n1312113912","lat":12.97934,"lon":123.98288,"name":"Shell","kind":"fuel","sure":false},
+{"id":"n1312113913","lat":12.9816,"lon":123.97556,"name":"Extrame","kind":"fuel","sure":false},
+{"id":"n1373339718","lat":12.97444,"lon":123.98827,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n1375482296","lat":12.85151,"lon":123.99639,"name":"Seaoil","kind":"fuel","sure":false},
+{"id":"n14422907801","lat":12.92301,"lon":123.67576,"name":"jeepney bus station","kind":"terminal","sure":false},
+{"id":"n2092145132","lat":12.90615,"lon":123.59421,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w158633311","lat":12.90309,"lon":123.59421,"name":"Donsol Transportation Terminal","kind":"terminal","sure":false},
+{"id":"w604094925","lat":12.66378,"lon":123.89964,"name":"Bulan Integrated Bus Terminal","kind":"terminal","sure":false},
+{"id":"w650484184","lat":12.97891,"lon":123.7978,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w650484194","lat":12.97471,"lon":123.7866,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w781670402","lat":12.97836,"lon":123.98553,"name":"Caltex","kind":"fuel","sure":false}
+]

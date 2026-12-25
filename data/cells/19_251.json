@@ -1,0 +1,15 @@
+[
+{"id":"n2552563048","lat":9.53501,"lon":125.56286,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n4348344083","lat":9.57248,"lon":125.73278,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n5875301738","lat":9.86852,"lon":125.969,"name":"Numancia Commercial Center","kind":"mall","sure":false},
+{"id":"n6037332691","lat":9.86878,"lon":125.9695,"name":"Gas station near Numancia Commercial Center","kind":"fuel","sure":false},
+{"id":"n6189572486","lat":9.63289,"lon":125.56558,"name":"Bad-As Van Terminal","kind":"terminal","sure":false},
+{"id":"n6240864793","lat":9.51543,"lon":125.72389,"name":"Gasoline Store 1","kind":"fuel","sure":false},
+{"id":"n6248456555","lat":9.53696,"lon":125.52325,"name":"Barangay Quezon Terminal","kind":"terminal","sure":false},
+{"id":"n6759296740","lat":9.90642,"lon":125.90052,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n9731966428","lat":9.57183,"lon":125.73283,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w1002954155","lat":9.66522,"lon":125.52913,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1409360585","lat":9.53667,"lon":125.56264,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w304233456","lat":9.57142,"lon":125.73075,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w569218127","lat":9.54055,"lon":125.53187,"name":"Mainit Filling Station","kind":"fuel","sure":false}
+]

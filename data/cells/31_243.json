@@ -1,0 +1,23 @@
+[
+{"id":"n10956458006","lat":15.84189,"lon":121.53462,"name":"Public CR near Petron","kind":"toilets","sure":true},
+{"id":"n10956474278","lat":15.75448,"lon":121.58114,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n11290208320","lat":15.74042,"lon":121.50021,"name":"Public CR near Bright Star Fuel","kind":"toilets","sure":true,"customers":true},
+{"id":"n2265851728","lat":15.75745,"lon":121.55294,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n2803770591","lat":15.75556,"lon":121.57281,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n2803770599","lat":15.75565,"lon":121.57271,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n2803796130","lat":15.75826,"lon":121.55721,"name":"Norfil Gas","kind":"fuel","sure":false},
+{"id":"n2803818101","lat":15.75361,"lon":121.55997,"name":"Genesis Transport - Baler Terminal","kind":"terminal","sure":false},
+{"id":"n2803823315","lat":15.75734,"lon":121.55132,"name":"Seaoil","kind":"fuel","sure":false},
+{"id":"n5258608005","lat":15.75748,"lon":121.55324,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"n5261397223","lat":15.73038,"lon":121.52312,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n5505625422","lat":15.84529,"lon":121.53505,"name":"Gavia","kind":"fuel","sure":false},
+{"id":"n5587124523","lat":15.84298,"lon":121.53481,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1061950025","lat":15.75361,"lon":121.54489,"name":"Eco Petrol","kind":"fuel","sure":false},
+{"id":"w1217973497","lat":15.84244,"lon":121.53476,"name":"EcoPetrol","kind":"fuel","sure":false},
+{"id":"w199478987","lat":15.75462,"lon":121.55855,"name":"Baler Central Terminal","kind":"terminal","sure":false},
+{"id":"w336208923","lat":15.72305,"lon":121.52309,"name":"Eco Petrol","kind":"fuel","sure":false},
+{"id":"w455664171","lat":15.75579,"lon":121.55754,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w708777727","lat":15.80233,"lon":121.54365,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w761623262","lat":15.75454,"lon":121.54486,"name":"NE Baler","kind":"mall","sure":false,"hours":"Mo-Su 09:00-20:00"},
+{"id":"w837310981","lat":15.75858,"lon":121.55852,"name":"Shell","kind":"fuel","sure":false}
+]

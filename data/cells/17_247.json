@@ -1,0 +1,22 @@
+[
+{"id":"n11182415542","lat":8.55616,"lon":123.64314,"name":"Calamba Integrated Bus Terminal","kind":"terminal","sure":false},
+{"id":"n11182422437","lat":8.617,"lon":123.71131,"name":"Faris Gas Station","kind":"fuel","sure":false},
+{"id":"n12123605602","lat":8.6086,"lon":123.72378,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"n12123671601","lat":8.56206,"lon":123.65139,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n12123817101","lat":8.51818,"lon":123.54389,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"n4381416191","lat":8.6566,"lon":123.60449,"name":"CMJ","kind":"fuel","sure":false,"hours":"Mo-Su 06:00-19:00"},
+{"id":"w1119516872","lat":8.61994,"lon":123.70942,"name":"Plaridel Bus Terminal","kind":"terminal","sure":false},
+{"id":"w1311453283","lat":8.52402,"lon":123.54936,"name":"Petron","kind":"fuel","sure":false,"hours":"Mo-Su 06:00-20:00"},
+{"id":"w1323018789","lat":8.55852,"lon":123.64434,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1414884165","lat":8.56482,"lon":123.64053,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1414884896","lat":8.56133,"lon":123.64139,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1436091636","lat":8.55153,"lon":123.76458,"name":"Cherry","kind":"fuel","sure":false},
+{"id":"w1436091661","lat":8.55116,"lon":123.76887,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w314665333","lat":8.55759,"lon":123.64398,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w314668317","lat":8.53934,"lon":123.56728,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w314668326","lat":8.55909,"lon":123.63566,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w314671836","lat":8.55974,"lon":123.64749,"name":"Shell","kind":"fuel","sure":true},
+{"id":"w629432410","lat":8.55615,"lon":123.64314,"name":"Calamba Integrated Terminal","kind":"terminal","sure":false},
+{"id":"w825749230","lat":8.61361,"lon":123.71827,"name":"Seaoil","kind":"fuel","sure":false},
+{"id":"w825752351","lat":8.60378,"lon":123.72197,"name":"Petron","kind":"fuel","sure":false}
+]

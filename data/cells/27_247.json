@@ -1,0 +1,18 @@
+[
+{"id":"n11746668252","lat":13.80665,"lon":123.88041,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n2603042220","lat":13.7631,"lon":123.86825,"name":"RCF Central Point","kind":"fuel","sure":false},
+{"id":"n4815558121","lat":13.88322,"lon":123.70045,"name":"Raymond Bus Station","kind":"terminal","sure":false},
+{"id":"n4815559221","lat":13.88332,"lon":123.6992,"name":"Superlines Bus Station","kind":"terminal","sure":false},
+{"id":"n4876955621","lat":13.72286,"lon":123.58253,"name":"Sabang Port","kind":"terminal","sure":false},
+{"id":"n5953087623","lat":13.72721,"lon":123.52008,"name":"Shell","kind":"fuel","sure":false},
+{"id":"n5960884892","lat":13.65643,"lon":123.50235,"name":"Total","kind":"fuel","sure":false},
+{"id":"r14676554","lat":13.71107,"lon":123.74419,"name":"Presentacion Public Market Terminal","kind":"terminal","sure":false},
+{"id":"w1420014614","lat":13.69823,"lon":123.51789,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w1420017969","lat":13.6982,"lon":123.51768,"name":"EYC Fuel Hub","kind":"fuel","sure":false},
+{"id":"w254492906","lat":13.78392,"lon":123.85924,"name":"CGS","kind":"fuel","sure":false},
+{"id":"w633186582","lat":13.69762,"lon":123.50312,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w775136362","lat":13.60437,"lon":123.52123,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w836293665","lat":13.73141,"lon":123.5207,"name":"Lagonoy Transport Terminal","kind":"terminal","sure":false},
+{"id":"w836685813","lat":13.72286,"lon":123.5821,"name":"Sabang-Naga UV Express Terminal","kind":"terminal","sure":false},
+{"id":"w867152188","lat":13.69837,"lon":123.5185,"name":"MileAge Gasoline Station","kind":"fuel","sure":false}
+]

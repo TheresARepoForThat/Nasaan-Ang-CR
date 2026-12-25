@@ -1,0 +1,18 @@
+[
+{"id":"n10816207006","lat":18.33507,"lon":122.08753,"name":"Elena's gas station","kind":"fuel","sure":false},
+{"id":"n11301956775","lat":18.46141,"lon":122.14337,"name":"GV Florida & GMW Santa Ana Terminal","kind":"terminal","sure":false},
+{"id":"n11301956780","lat":18.46085,"lon":122.1426,"name":"EMC-LBS Bus Terminal to Manila","kind":"terminal","sure":false},
+{"id":"n11370377670","lat":18.46144,"lon":122.1432,"name":"GV Florida (Santa Ana to Manila) & GMV (Santa Ana to Baguio via Laoag) Bus Terminal","kind":"terminal","sure":false},
+{"id":"n11370377671","lat":18.46088,"lon":122.1426,"name":"EMC-LBS (Santa Ana to Cubao, QC) Bus Terminal","kind":"terminal","sure":false},
+{"id":"n11370377672","lat":18.46225,"lon":122.14347,"name":"Van Terminal (Santa Ana to Aparri & Tuguegarao City)","kind":"terminal","sure":false},
+{"id":"n2240791373","lat":18.46258,"lon":122.14252,"name":"GV Florida - Santa Ana Terminal","kind":"terminal","sure":false},
+{"id":"n2240791374","lat":18.46223,"lon":122.14346,"name":"SAVTOSCO","kind":"terminal","sure":false},
+{"id":"n4198156091","lat":18.46143,"lon":122.14349,"name":"Terminal near GV Florida & GMW Santa Ana Terminal","kind":"terminal","sure":false},
+{"id":"n5929365120","lat":18.45151,"lon":122.14138,"name":"mall","kind":"mall","sure":false},
+{"id":"w1308302098","lat":18.44253,"lon":122.1343,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w434977023","lat":18.46007,"lon":122.14263,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w625597374","lat":18.4766,"lon":122.15257,"name":"Phoenix","kind":"fuel","sure":false},
+{"id":"w625838975","lat":18.46111,"lon":122.14312,"name":"Gas station near GV Florida (Santa Ana to Manila) & GMV (Santa Ana to Baguio via Laoag) Bus Terminal","kind":"fuel","sure":false},
+{"id":"w808996095","lat":18.26708,"lon":122.00174,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w909867251","lat":18.37275,"lon":122.12052,"name":"Shell","kind":"fuel","sure":true}
+]

@@ -1,0 +1,8 @@
+[
+{"id":"n12572819041","lat":16.24447,"lon":122.07818,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"n12591784832","lat":16.28088,"lon":122.12247,"name":"Gas station near Casiguran Bus Terminal","kind":"fuel","sure":false},
+{"id":"n5271296721","lat":16.28016,"lon":122.12265,"name":"Casiguran Bus Terminal","kind":"terminal","sure":false},
+{"id":"w1077601260","lat":16.1951,"lon":122.07191,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w1215615721","lat":16.27139,"lon":122.10503,"name":"Juvan","kind":"fuel","sure":false},
+{"id":"w1215622023","lat":16.27575,"lon":122.12034,"name":"JMP Gasoline Station","kind":"fuel","sure":false}
+]

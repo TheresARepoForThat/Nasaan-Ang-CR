@@ -1,0 +1,16 @@
+[
+{"id":"n4605036591","lat":17.41295,"lon":121.44692,"name":"Oil Exchange","kind":"fuel","sure":false},
+{"id":"n4646582391","lat":17.47306,"lon":121.46419,"name":"Victory Liner","kind":"terminal","sure":false,"hours":"Mo-Su 08:00-17:00"},
+{"id":"n4840790725","lat":17.46865,"lon":121.46497,"name":"Dangwa","kind":"terminal","sure":false},
+{"id":"w1206380545","lat":17.41351,"lon":121.45029,"name":"PTT","kind":"fuel","sure":false},
+{"id":"w1206380547","lat":17.41393,"lon":121.45115,"name":"Seaoil","kind":"fuel","sure":false},
+{"id":"w273999549","lat":17.04207,"lon":121.00762,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w273999580","lat":17.01203,"lon":121.01674,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w653335665","lat":17.45817,"lon":121.46103,"name":"Total","kind":"fuel","sure":false},
+{"id":"w804534335","lat":17.42315,"lon":121.44269,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w804534357","lat":17.41475,"lon":121.44489,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w809123544","lat":17.46966,"lon":121.46558,"name":"Total","kind":"fuel","sure":false},
+{"id":"w809123565","lat":17.47036,"lon":121.46736,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w843906119","lat":17.41662,"lon":121.44364,"name":"Total","kind":"fuel","sure":false},
+{"id":"w878461346","lat":17.26539,"lon":121.15036,"name":"Gas station","kind":"fuel","sure":false}
+]

@@ -1,0 +1,14 @@
+[
+{"id":"n12485472801","lat":12.57035,"lon":120.94358,"name":"Calintaan Bus Terminal","kind":"terminal","sure":false},
+{"id":"n2139980623","lat":12.84719,"lon":120.77932,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n2670209349","lat":12.85711,"lon":120.75287,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4702923890","lat":12.87812,"lon":120.81022,"name":"Mindoro Oil Gasoline Station","kind":"fuel","sure":false},
+{"id":"n4735674021","lat":12.8828,"lon":120.82985,"name":"Petron","kind":"fuel","sure":false,"hours":"Mo-Su 07:00-19:00"},
+{"id":"w261405496","lat":12.84165,"lon":120.77599,"name":"Fil Oil","kind":"fuel","sure":false},
+{"id":"w261406431","lat":12.85885,"lon":120.78509,"name":"Flying V","kind":"fuel","sure":false},
+{"id":"w411381110","lat":12.85339,"lon":120.78335,"name":"GoldMin Fuel","kind":"fuel","sure":false},
+{"id":"w411381111","lat":12.86332,"lon":120.79394,"name":"M2 Gasoline Station","kind":"fuel","sure":false},
+{"id":"w411562227","lat":12.71877,"lon":120.8566,"name":"Fil Oil","kind":"fuel","sure":false},
+{"id":"w412265104","lat":12.83171,"lon":120.77955,"name":"KMB","kind":"fuel","sure":false},
+{"id":"w412285801","lat":12.57302,"lon":120.94331,"name":"Petron","kind":"fuel","sure":false}
+]

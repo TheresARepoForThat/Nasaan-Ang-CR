@@ -1,0 +1,22 @@
+[
+{"id":"n10839086605","lat":9.75471,"lon":126.05187,"name":"Datsco New Local Bus Terminal","kind":"terminal","sure":false},
+{"id":"n11223675637","lat":9.83476,"lon":126.01137,"name":"EnerG Gas Station","kind":"fuel","sure":false,"hours":"Su-Fr 06:00-17:00"},
+{"id":"n12584800101","lat":9.86619,"lon":126.09789,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"n13369406732","lat":9.76604,"lon":126.12735,"name":"Little Rotti","kind":"other","sure":true,"hours":"Mo-Su 06:30-17:00","customers":true},
+{"id":"n13371108676","lat":9.85681,"lon":126.01598,"name":"Public CR","kind":"toilets","sure":true,"customers":true},
+{"id":"n13518301447","lat":9.79263,"lon":126.15544,"name":"General Luna Integrated Terminal, New location for Datsco bus to Dapa","kind":"terminal","sure":false},
+{"id":"n3393614503","lat":9.87425,"lon":126.11753,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4870838721","lat":9.756,"lon":126.0509,"name":"Dapa Terminal","kind":"terminal","sure":false},
+{"id":"n5197664232","lat":9.78699,"lon":126.15533,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n5197675532","lat":9.75515,"lon":126.05101,"name":"Public CR near Datsco Bus Terminal Dapa","kind":"toilets","sure":true},
+{"id":"n6203843285","lat":9.8641,"lon":126.09845,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n6929571289","lat":9.77166,"lon":126.02827,"name":"Shammah fuel station","kind":"fuel","sure":false},
+{"id":"n7016919285","lat":9.92448,"lon":126.0517,"name":"FJ Fuel Station","kind":"fuel","sure":false},
+{"id":"n9829690767","lat":9.78403,"lon":126.15716,"name":"Datsco bus stop","kind":"terminal","sure":false},
+{"id":"n9829929557","lat":9.75544,"lon":126.05052,"name":"Datsco Bus Terminal Dapa","kind":"terminal","sure":false},
+{"id":"n9830668195","lat":9.81061,"lon":126.16538,"name":"Full Tank","kind":"fuel","sure":false},
+{"id":"n9832220407","lat":9.76522,"lon":126.16825,"name":"Toilets","kind":"toilets","sure":true},
+{"id":"w1047745781","lat":9.75603,"lon":126.0502,"name":"Petron","kind":"fuel","sure":true},
+{"id":"w322148346","lat":9.85696,"lon":126.016,"name":"Sayak Airport","kind":"toilets","sure":true,"wheelchair":true},
+{"id":"w779225837","lat":9.79064,"lon":126.15194,"name":"Nissi Savers Oil","kind":"fuel","sure":false}
+]

@@ -1,0 +1,19 @@
+[
+{"id":"n5475108921","lat":14.66349,"lon":121.60543,"name":"Syltex","kind":"fuel","sure":false},
+{"id":"n5644931821","lat":14.80837,"lon":121.90049,"name":"Anawan Jeep Terminal","kind":"terminal","sure":false},
+{"id":"n6434880186","lat":14.52236,"lon":121.53906,"name":"Area 23","kind":"fuel","sure":false},
+{"id":"w1364457488","lat":14.71629,"lon":121.62084,"name":"Star K","kind":"fuel","sure":false},
+{"id":"w496607582","lat":14.75334,"lon":121.61869,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w502307660","lat":14.74465,"lon":121.64725,"name":"Raymond Bus Terminal","kind":"terminal","sure":false},
+{"id":"w631015199","lat":14.74445,"lon":121.62904,"name":"Vlex","kind":"fuel","sure":false},
+{"id":"w770790968","lat":14.74729,"lon":121.65147,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w773616105","lat":14.69385,"lon":121.71919,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w776069002","lat":14.73505,"lon":121.64118,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w776295360","lat":14.73294,"lon":121.6398,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w776600265","lat":14.66056,"lon":121.60392,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w829992153","lat":14.73211,"lon":121.63928,"name":"Gas station near Petron","kind":"fuel","sure":false},
+{"id":"w860892897","lat":14.66205,"lon":121.60583,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w860938128","lat":14.74481,"lon":121.64781,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w966900466","lat":14.57528,"lon":121.6182,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w997315210","lat":14.66747,"lon":121.60923,"name":"Petron","kind":"fuel","sure":false}
+]

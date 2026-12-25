@@ -1,0 +1,10 @@
+[
+{"id":"n6341099291","lat":5.86204,"lon":124.98616,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n6342514949","lat":5.86189,"lon":124.99237,"name":"Flying V","kind":"fuel","sure":false},
+{"id":"n6342619088","lat":5.92907,"lon":124.75422,"name":"JLM Station","kind":"fuel","sure":false},
+{"id":"n9097587158","lat":5.98949,"lon":124.62928,"name":"Seaoil","kind":"fuel","sure":false},
+{"id":"w313347930","lat":5.99,"lon":124.62603,"name":"Shell Gasoline Station","kind":"fuel","sure":false},
+{"id":"w715646721","lat":5.99178,"lon":124.62674,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w715646723","lat":5.99122,"lon":124.6283,"name":"Sarangani Quality Fuels","kind":"fuel","sure":false},
+{"id":"w983876902","lat":5.99746,"lon":124.62072,"name":"Kiamba Public Terminal","kind":"terminal","sure":false}
+]

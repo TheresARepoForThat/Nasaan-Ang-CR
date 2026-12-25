@@ -1,0 +1,17 @@
+[
+{"id":"n13518302736","lat":11.99718,"lon":120.20281,"name":"Q express bus station","kind":"terminal","sure":false},
+{"id":"n3440188791","lat":11.9595,"lon":120.22663,"name":"Public CR","kind":"toilets","sure":true,"free":true,"wheelchair":false},
+{"id":"n4064459164","lat":11.99939,"lon":120.20521,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4074829565","lat":11.89131,"lon":120.02379,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4617492090","lat":11.99242,"lon":120.21191,"name":"Filoil","kind":"fuel","sure":false},
+{"id":"n4630910892","lat":11.99909,"lon":120.20217,"name":"Airport Shuttle Terminal","kind":"terminal","sure":false},
+{"id":"n6652354186","lat":11.99475,"lon":120.20521,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w173939240","lat":11.99163,"lon":120.22785,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w246063676","lat":11.99902,"lon":120.21094,"name":"Sinamay Gasoline Station","kind":"fuel","sure":false},
+{"id":"w320474381","lat":11.99666,"lon":120.20279,"name":"Coron Bus and Jeepney Terminal","kind":"terminal","sure":false},
+{"id":"w361357961","lat":11.92472,"lon":120.25431,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w403987445","lat":11.99859,"lon":120.20633,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w403987447","lat":11.99901,"lon":120.20563,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w689890743","lat":11.936,"lon":120.19358,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w689890766","lat":11.94932,"lon":120.19349,"name":"Public CR","kind":"toilets","sure":true}
+]

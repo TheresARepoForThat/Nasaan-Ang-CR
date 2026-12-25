@@ -1,0 +1,19 @@
+[
+{"id":"n11834010869","lat":12.3779,"lon":123.62346,"name":"Bicol Isarog","kind":"terminal","sure":false},
+{"id":"n14426825902","lat":12.36381,"lon":123.6215,"name":"Central Terminal","kind":"terminal","sure":false},
+{"id":"n14426826201","lat":12.32454,"lon":123.63693,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n6332194485","lat":12.02002,"lon":123.99264,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1053501153","lat":12.31696,"lon":123.56004,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1395054782","lat":12.22336,"lon":123.83449,"name":"Jetti","kind":"fuel","sure":false},
+{"id":"w1395327516","lat":12.34666,"lon":123.63889,"name":"Jetti","kind":"fuel","sure":false},
+{"id":"w1416231176","lat":12.36018,"lon":123.62048,"name":"StarOil","kind":"fuel","sure":false},
+{"id":"w316373692","lat":12.339,"lon":123.65565,"name":"Fuel Xpress","kind":"fuel","sure":false},
+{"id":"w417772474","lat":12.3685,"lon":123.61747,"name":"LCC Department Store","kind":"mall","sure":false},
+{"id":"w641778854","lat":12.35965,"lon":123.62557,"name":"Gaisano Capital Masbate","kind":"mall","sure":false,"hours":"Mo-Su 08:00-20:00"},
+{"id":"w907600137","lat":12.34481,"lon":123.64629,"name":"FilOil","kind":"fuel","sure":true},
+{"id":"w909577830","lat":12.36045,"lon":123.62189,"name":"Petron","kind":"fuel","sure":true},
+{"id":"w909577834","lat":12.35953,"lon":123.62515,"name":"Gas station near Gaisano Capital Masbate","kind":"fuel","sure":false},
+{"id":"w909577836","lat":12.36093,"lon":123.62465,"name":"Shell","kind":"fuel","sure":true},
+{"id":"w909577838","lat":12.36138,"lon":123.62485,"name":"Caltex","kind":"fuel","sure":true},
+{"id":"w909577852","lat":12.36361,"lon":123.62557,"name":"Total","kind":"fuel","sure":true}
+]

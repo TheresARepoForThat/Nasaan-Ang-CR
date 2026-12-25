@@ -1,0 +1,19 @@
+[
+{"id":"n4024967037","lat":9.24218,"lon":126.17197,"name":"Burgos Terminal","kind":"terminal","sure":false},
+{"id":"n4025382493","lat":9.07478,"lon":126.19888,"name":"Centro Petron Gas Station","kind":"fuel","sure":false},
+{"id":"n5653992821","lat":9.22834,"lon":126.01771,"name":"Carmen Bus Terminal","kind":"terminal","sure":false},
+{"id":"w1027242463","lat":9.07753,"lon":126.18578,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1027242466","lat":9.07696,"lon":126.18397,"name":"Phoenix","kind":"fuel","sure":true},
+{"id":"w1027242486","lat":9.0761,"lon":126.19853,"name":"Gaisano Capital Tandag","kind":"mall","sure":false,"hours":"Mo-Su 09:00-20:00"},
+{"id":"w1548811903","lat":9.23439,"lon":126.05562,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w1548811904","lat":9.23445,"lon":126.05558,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w1548811905","lat":9.23446,"lon":126.05552,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w228828011","lat":9.0492,"lon":126.20987,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w228830008","lat":9.07727,"lon":126.18345,"name":"Lumictin Gas Station","kind":"fuel","sure":false},
+{"id":"w400096693","lat":9.07568,"lon":126.19788,"name":"Caltex","kind":"fuel","sure":true,"hours":"24/7"},
+{"id":"w400716084","lat":9.06389,"lon":126.19915,"name":"Tandag City Land Transport Terminal","kind":"terminal","sure":false},
+{"id":"w400719360","lat":9.07068,"lon":126.20226,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w403576297","lat":9.06363,"lon":126.20461,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w453641409","lat":9.0811,"lon":126.19791,"name":"Shell","kind":"fuel","sure":true},
+{"id":"w960121495","lat":9.01771,"lon":126.17958,"name":"Gas station","kind":"fuel","sure":false}
+]

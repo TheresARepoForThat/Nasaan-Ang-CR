@@ -1,0 +1,23 @@
+[
+{"id":"n2450602822","lat":13.57892,"lon":124.22862,"name":"Virac Jeep and Bus Terminal","kind":"terminal","sure":false},
+{"id":"n2498151149","lat":13.57963,"lon":124.22151,"name":"Silangan","kind":"fuel","sure":false},
+{"id":"n2504569808","lat":13.59676,"lon":124.1013,"name":"PowerZone","kind":"fuel","sure":false},
+{"id":"n2505095305","lat":13.59778,"lon":124.09697,"name":"RSL Bus Ticketing Station","kind":"terminal","sure":false},
+{"id":"n2522807732","lat":13.57746,"lon":124.22244,"name":"Public CR","kind":"toilets","sure":true,"free":true},
+{"id":"n2522807739","lat":13.57752,"lon":124.22248,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n2806164238","lat":13.98746,"lon":124.1348,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n3442550823","lat":13.57986,"lon":124.22845,"name":"Virac Town Center","kind":"mall","sure":false},
+{"id":"n4594110386","lat":13.5759,"lon":124.22829,"name":"Bicol Isarog - Virac Terminal","kind":"terminal","sure":false},
+{"id":"n5183554422","lat":13.58164,"lon":124.23336,"name":"Jeepney to Baras","kind":"terminal","sure":false},
+{"id":"n9797992050","lat":13.58888,"lon":124.19949,"name":"Ultragas","kind":"fuel","sure":false},
+{"id":"w1411870679","lat":13.61121,"lon":124.29454,"name":"Powerzone","kind":"fuel","sure":false},
+{"id":"w1526295264","lat":13.58689,"lon":124.23885,"name":"Powerzone","kind":"fuel","sure":false},
+{"id":"w1543113489","lat":13.60363,"lon":124.08566,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w237476168","lat":13.58094,"lon":124.21559,"name":"Powerzone","kind":"fuel","sure":false},
+{"id":"w237476171","lat":13.58359,"lon":124.23405,"name":"Powerzone","kind":"fuel","sure":false},
+{"id":"w292833897","lat":13.58812,"lon":124.24031,"name":"Silangan","kind":"fuel","sure":false},
+{"id":"w292899808","lat":13.58168,"lon":124.22754,"name":"Powerzone","kind":"fuel","sure":false},
+{"id":"w752014274","lat":13.58073,"lon":124.22861,"name":"Public CR near Virac Town Center","kind":"toilets","sure":true,"wheelchair":true},
+{"id":"w752886518","lat":13.57879,"lon":124.22413,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w861341754","lat":13.57994,"lon":124.21823,"name":"Silangan","kind":"fuel","sure":false}
+]

@@ -1,0 +1,19 @@
+[
+{"id":"n12591685918","lat":16.13775,"lon":121.94306,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4412691690","lat":16.34083,"lon":121.68093,"name":"GV FLORIDA BUS STATION","kind":"terminal","sure":false},
+{"id":"n4412751391","lat":16.34145,"lon":121.6814,"name":"QUICKVAN VAN TERMINAL","kind":"terminal","sure":false},
+{"id":"n4412751790","lat":16.341,"lon":121.68241,"name":"MACSAND VAN TERMINAL","kind":"terminal","sure":false},
+{"id":"n4412850692","lat":16.34193,"lon":121.68156,"name":"NORTH LUZON BUS TERMINAL","kind":"terminal","sure":false},
+{"id":"n7296620391","lat":16.34064,"lon":121.68114,"name":"Five Star - Maddela Terminal","kind":"terminal","sure":false},
+{"id":"w1215259632","lat":16.42958,"lon":121.51344,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1215449106","lat":16.07749,"lon":121.76668,"name":"EcoPetrol","kind":"fuel","sure":false},
+{"id":"w1215464918","lat":16.14274,"lon":121.94044,"name":"M.A. Vertudez Gas Station","kind":"fuel","sure":false},
+{"id":"w1215464920","lat":16.14417,"lon":121.94617,"name":"Gas n' Go","kind":"fuel","sure":false},
+{"id":"w1366676603","lat":16.33965,"lon":121.68126,"name":"Total","kind":"fuel","sure":false},
+{"id":"w1373017758","lat":16.48492,"lon":121.59273,"name":"JC Gas","kind":"fuel","sure":false},
+{"id":"w1373017774","lat":16.49057,"lon":121.58709,"name":"Tam-an Oil","kind":"fuel","sure":false},
+{"id":"w1373017780","lat":16.49127,"lon":121.58543,"name":"North Pacific Gas Station","kind":"fuel","sure":false},
+{"id":"w1456582395","lat":16.07764,"lon":121.78158,"name":"U need gas","kind":"fuel","sure":false},
+{"id":"w606883285","lat":16.25271,"lon":121.71925,"name":"Ikayu Gas Station","kind":"fuel","sure":false},
+{"id":"w607577260","lat":16.33838,"lon":121.67437,"name":"Multi-Gas","kind":"fuel","sure":false}
+]

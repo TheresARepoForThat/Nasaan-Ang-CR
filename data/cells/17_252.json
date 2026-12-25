@@ -1,0 +1,16 @@
+[
+{"id":"n1226386252","lat":8.5312,"lon":126.12055,"name":"Gas Petronas","kind":"fuel","sure":false},
+{"id":"n2374750744","lat":8.62329,"lon":126.08554,"name":"Phoenix","kind":"fuel","sure":false},
+{"id":"n2374770732","lat":8.67699,"lon":126.13722,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"n2374848279","lat":8.80122,"lon":126.29788,"name":"Marihatag Transport Terminal","kind":"terminal","sure":false},
+{"id":"n2826281341","lat":8.52146,"lon":126.1205,"name":"Phoenix","kind":"fuel","sure":false},
+{"id":"n2826310377","lat":8.52579,"lon":126.12,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n2826371132","lat":8.62697,"lon":126.08896,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n2826371133","lat":8.67286,"lon":126.13481,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n2826384014","lat":8.69916,"lon":126.18175,"name":"DPWH Rest Area","kind":"toilets","sure":true},
+{"id":"n3389179131","lat":8.53775,"lon":126.11888,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n4035577452","lat":8.94221,"lon":126.04084,"name":"Barangay Tina Transport Terminal","kind":"terminal","sure":false},
+{"id":"w1228871422","lat":8.50373,"lon":126.04277,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1290231412","lat":8.80114,"lon":126.29785,"name":"Marihatag Transport Terminal","kind":"terminal","sure":false},
+{"id":"w314672632","lat":8.53706,"lon":126.11976,"name":"Gas station near Petron","kind":"fuel","sure":false}
+]

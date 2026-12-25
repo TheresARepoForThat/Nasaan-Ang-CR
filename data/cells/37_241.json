@@ -1,0 +1,23 @@
+[
+{"id":"n1238067273","lat":18.53609,"lon":120.76419,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n1238076438","lat":18.52738,"lon":120.78884,"name":"public comfort room","kind":"toilets","sure":true},
+{"id":"n1238089224","lat":18.53091,"lon":120.7945,"name":"Shell","kind":"toilets","sure":true,"customers":true},
+{"id":"n1238091039","lat":18.55339,"lon":120.7967,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n1238091041","lat":18.55053,"lon":120.79387,"name":"KNS","kind":"fuel","sure":false},
+{"id":"n1238122880","lat":18.57431,"lon":120.79805,"name":"Male Urinal","kind":"toilets","sure":true},
+{"id":"n13518301440","lat":18.552,"lon":120.79559,"name":"Bus station, buses to Laoag","kind":"terminal","sure":false},
+{"id":"n1727887226","lat":18.57462,"lon":120.79872,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n1727906918","lat":18.53189,"lon":120.79521,"name":"Flying V","kind":"fuel","sure":false},
+{"id":"n1911335673","lat":18.5287,"lon":120.69229,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n3329661685","lat":18.51662,"lon":120.62676,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4678437189","lat":18.58144,"lon":120.78353,"name":"Public CR","kind":"toilets","sure":true,"wheelchair":true},
+{"id":"n4992438721","lat":18.51127,"lon":120.64017,"name":"Phoenix","kind":"fuel","sure":false},
+{"id":"n5002739122","lat":18.51091,"lon":120.79286,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n7255183977","lat":18.62129,"lon":120.85976,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n7255184653","lat":18.51433,"lon":120.7146,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n7255458946","lat":18.53748,"lon":120.65245,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w1464083626","lat":18.59198,"lon":120.86,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w180550269","lat":18.62533,"lon":120.85801,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w258859045","lat":18.51171,"lon":120.6439,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w447352558","lat":18.52352,"lon":120.74575,"name":"Ecoil","kind":"fuel","sure":false}
+]

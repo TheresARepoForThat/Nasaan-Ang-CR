@@ -1,0 +1,10 @@
+[
+{"id":"n13380337215","lat":7.07238,"lon":122.02368,"name":"Public CR","kind":"toilets","sure":true,"wheelchair":false},
+{"id":"n2746874915","lat":7.09807,"lon":122.24071,"name":"Public CR","kind":"toilets","sure":true,"customers":true},
+{"id":"n2746874919","lat":7.09812,"lon":122.24014,"name":"Public CR","kind":"toilets","sure":true,"customers":true},
+{"id":"n4001704662","lat":7.20636,"lon":122.22825,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1442943468","lat":7.07779,"lon":122.21327,"name":"Land Oil","kind":"fuel","sure":false},
+{"id":"w1442943474","lat":7.07519,"lon":122.21163,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w243879150","lat":7.07393,"lon":122.21045,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w274712224","lat":7.07569,"lon":122.20583,"name":"Public CR","kind":"toilets","sure":true}
+]

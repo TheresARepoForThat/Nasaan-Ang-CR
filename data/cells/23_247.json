@@ -1,0 +1,8 @@
+[
+{"id":"n4460307600","lat":11.92649,"lon":123.77147,"name":"Caltex","kind":"fuel","sure":false,"hours":"24/7"},
+{"id":"n4460330389","lat":11.9318,"lon":123.76889,"name":"Gelly Trucking","kind":"terminal","sure":false,"hours":"Mo-Su 08:00-17:00"},
+{"id":"n9797871547","lat":11.86861,"lon":123.90551,"name":"FilOil","kind":"fuel","sure":false},
+{"id":"n9797871548","lat":11.86977,"lon":123.91051,"name":"Fuel Express","kind":"fuel","sure":false},
+{"id":"n9797871549","lat":11.86899,"lon":123.91174,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"n9797871550","lat":11.86914,"lon":123.91193,"name":"Petron","kind":"fuel","sure":false}
+]

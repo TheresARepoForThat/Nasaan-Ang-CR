@@ -1,0 +1,20 @@
+[
+{"id":"n12195885779","lat":6.96993,"lon":121.94614,"name":"Seaoil","kind":"fuel","sure":false},
+{"id":"n12195917552","lat":6.97223,"lon":121.9444,"name":"Petro Gazz","kind":"fuel","sure":false},
+{"id":"n12196365448","lat":6.94745,"lon":121.98343,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"n12900823701","lat":6.97013,"lon":121.93707,"name":"Minsu Oil Incorprated Fuel Depot","kind":"fuel","sure":false},
+{"id":"n4561070189","lat":6.95525,"lon":121.97171,"name":"Mega Gasoline Station","kind":"fuel","sure":false},
+{"id":"n5583783040","lat":6.7072,"lon":121.97278,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n5583783635","lat":6.70427,"lon":121.96918,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"n5583788445","lat":6.70712,"lon":121.9708,"name":"EC Gas","kind":"fuel","sure":false},
+{"id":"n5732872121","lat":6.70535,"lon":121.97093,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n5795750898","lat":6.69547,"lon":121.96886,"name":"Isabela City West terminal","kind":"terminal","sure":false},
+{"id":"w1068976449","lat":6.70423,"lon":121.98058,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w1352896291","lat":6.9591,"lon":121.95036,"name":"Mall","kind":"mall","sure":false},
+{"id":"w1352896295","lat":6.95548,"lon":121.95363,"name":"Yubenco","kind":"mall","sure":false},
+{"id":"w1375775838","lat":6.9651,"lon":121.94797,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w1532608326","lat":6.95241,"lon":121.97757,"name":"Seaoil","kind":"fuel","sure":false},
+{"id":"w269769012","lat":6.96962,"lon":121.9473,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w535044383","lat":6.95512,"lon":121.96859,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w663531515","lat":6.70442,"lon":121.98159,"name":"Isabela Bus Terminal","kind":"terminal","sure":false}
+]

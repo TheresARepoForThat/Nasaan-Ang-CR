@@ -1,0 +1,16 @@
+[
+{"id":"n12293852125","lat":13.30365,"lon":121.85653,"name":"D'ARCO","kind":"fuel","sure":false},
+{"id":"n1374372818","lat":13.47667,"lon":121.86034,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"n1769483762","lat":13.47321,"lon":121.86039,"name":"Mogpog - Boac","kind":"terminal","sure":false},
+{"id":"n4258037365","lat":13.44898,"lon":121.83942,"name":"Boac Jeepney Terminal","kind":"terminal","sure":false},
+{"id":"n5431384934","lat":13.39088,"lon":121.82675,"name":"S-Oil","kind":"fuel","sure":false},
+{"id":"n5433051022","lat":13.37598,"lon":121.82665,"name":"Zoom","kind":"fuel","sure":false},
+{"id":"n5521820734","lat":13.44792,"lon":121.83823,"name":"Public CR","kind":"toilets","sure":true,"hours":"24/7"},
+{"id":"w1506143857","lat":13.25564,"lon":121.93875,"name":"Filoil","kind":"fuel","sure":false},
+{"id":"w1585587379","lat":13.43226,"lon":121.85389,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1585587391","lat":13.45161,"lon":121.84697,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w812781408","lat":13.4476,"lon":121.84243,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w812781410","lat":13.44958,"lon":121.83504,"name":"FilOil","kind":"fuel","sure":false},
+{"id":"w812992406","lat":13.47812,"lon":121.85688,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w812992410","lat":13.4726,"lon":121.8596,"name":"Filoil","kind":"fuel","sure":false}
+]

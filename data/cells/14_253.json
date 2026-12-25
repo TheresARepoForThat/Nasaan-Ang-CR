@@ -1,0 +1,10 @@
+[
+{"id":"n2089568255","lat":7.21103,"lon":126.53275,"name":"Van Terminal","kind":"terminal","sure":false},
+{"id":"n3014249223","lat":7.21335,"lon":126.53268,"name":"Gas Station","kind":"fuel","sure":false},
+{"id":"n3933236200","lat":7.12546,"lon":126.50714,"name":"CFR Gas Station","kind":"fuel","sure":false},
+{"id":"n9027416446","lat":7.45434,"lon":126.58247,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w178425734","lat":7.334,"lon":126.56432,"name":"Phoenix","kind":"fuel","sure":false},
+{"id":"w198873419","lat":7.33056,"lon":126.56276,"name":"Caraga Overland Integrated Terminal","kind":"terminal","sure":false},
+{"id":"w208189868","lat":7.20986,"lon":126.53324,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w208190547","lat":7.3352,"lon":126.56409,"name":"Grand Victoria Gas","kind":"fuel","sure":false}
+]

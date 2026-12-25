@@ -1,0 +1,19 @@
+[
+{"id":"n10839644951","lat":18.40576,"lon":121.04271,"name":"Gas","kind":"fuel","sure":false},
+{"id":"n10969916705","lat":18.48166,"lon":121.34324,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"n13351050737","lat":18.41712,"lon":121.07394,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n13351085476","lat":18.25208,"lon":121.04596,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n13358409114","lat":18.44516,"lon":121.08809,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n13361379708","lat":18.131,"lon":121.07216,"name":"Fuel Station","kind":"fuel","sure":false},
+{"id":"n2555242995","lat":18.21732,"lon":121.41868,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n2555281913","lat":18.20869,"lon":121.42357,"name":"Shell","kind":"fuel","sure":false},
+{"id":"n2555632960","lat":18.28953,"lon":121.43505,"name":"Sea Oil","kind":"fuel","sure":false},
+{"id":"n2566564339","lat":18.35104,"lon":121.41143,"name":"Terminal","kind":"terminal","sure":false},
+{"id":"n4531101790","lat":18.4836,"lon":121.34282,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1304193770","lat":18.34267,"lon":121.41633,"name":"Total","kind":"fuel","sure":false},
+{"id":"w628106357","lat":18.23846,"lon":121.37069,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w633664057","lat":18.34063,"lon":121.3907,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w633802228","lat":18.35204,"lon":121.41036,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w639771129","lat":18.28957,"lon":121.43501,"name":"Sea Oil","kind":"fuel","sure":false},
+{"id":"w908297390","lat":18.48604,"lon":121.34151,"name":"Petron","kind":"fuel","sure":false}
+]

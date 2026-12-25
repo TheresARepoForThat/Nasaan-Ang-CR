@@ -1,0 +1,22 @@
+[
+{"id":"n10840888216","lat":8.57353,"lon":124.44066,"name":"Public CR near Velox","kind":"toilets","sure":true,"customers":true},
+{"id":"n10840888241","lat":8.57422,"lon":124.43919,"name":"Public CR near Petron","kind":"toilets","sure":true,"customers":true},
+{"id":"n11395753109","lat":8.60847,"lon":124.45865,"name":"Public CR near Laguindingan Airport","kind":"toilets","sure":true,"free":true},
+{"id":"n11811776747","lat":8.57236,"lon":124.46908,"name":"Blu Energy","kind":"fuel","sure":false},
+{"id":"n11815626676","lat":8.60858,"lon":124.45857,"name":"Public CR near Laguindingan Airport","kind":"toilets","sure":true,"wheelchair":false},
+{"id":"n12342747201","lat":8.57013,"lon":124.4369,"name":"Public CR near Laguindingan Transport Terminal","kind":"toilets","sure":true},
+{"id":"n4120006693","lat":8.60804,"lon":124.45839,"name":"Laguindingan Airport","kind":"terminal","sure":false},
+{"id":"n5641410123","lat":8.5585,"lon":124.35028,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n9589066576","lat":8.60843,"lon":124.45814,"name":"Public CR near Laguindingan Airport","kind":"toilets","sure":true,"free":true},
+{"id":"n9655138119","lat":8.58591,"lon":124.42099,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1050679394","lat":8.5953,"lon":124.40528,"name":"Gitagum Bus Terminal","kind":"terminal","sure":false},
+{"id":"w1562639966","lat":8.50286,"lon":124.30762,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w311354455","lat":8.573,"lon":124.44143,"name":"Laguindingan Public Market","kind":"fuel","sure":false},
+{"id":"w314665859","lat":8.57221,"lon":124.47191,"name":"Oleum","kind":"fuel","sure":false},
+{"id":"w468611913","lat":8.57348,"lon":124.4389,"name":"Phoenix","kind":"fuel","sure":false},
+{"id":"w468612237","lat":8.57368,"lon":124.43974,"name":"Seaoil","kind":"fuel","sure":false},
+{"id":"w468612268","lat":8.57362,"lon":124.43819,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w468612280","lat":8.573,"lon":124.44133,"name":"Triple G","kind":"fuel","sure":false},
+{"id":"w779828985","lat":8.5714,"lon":124.47413,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w848285332","lat":8.59589,"lon":124.40576,"name":"Petron","kind":"fuel","sure":false}
+]

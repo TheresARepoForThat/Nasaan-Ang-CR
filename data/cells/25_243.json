@@ -1,0 +1,9 @@
+[
+{"id":"n11363364395","lat":12.59177,"lon":121.50972,"name":"Total","kind":"fuel","sure":false},
+{"id":"n5360985321","lat":12.59372,"lon":121.52814,"name":"Van Terminal","kind":"terminal","sure":false},
+{"id":"n6683023185","lat":12.58877,"lon":121.51833,"name":"RODASTCO Terminal","kind":"terminal","sure":false},
+{"id":"n6715894287","lat":12.59086,"lon":121.51107,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w1531622830","lat":12.58613,"lon":121.51909,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1531624324","lat":12.59615,"lon":121.52648,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w343777230","lat":12.59172,"lon":121.51694,"name":"Shell","kind":"fuel","sure":false}
+]

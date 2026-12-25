@@ -1,0 +1,15 @@
+[
+{"id":"n11951116269","lat":8.0249,"lon":125.92234,"name":"NMG Gas Station","kind":"fuel","sure":false},
+{"id":"n4082292181","lat":8.18703,"lon":125.85291,"name":"Terminal","kind":"terminal","sure":false},
+{"id":"n6198812186","lat":8.44924,"lon":125.78652,"name":"Big J","kind":"fuel","sure":false},
+{"id":"w1003186590","lat":8.49424,"lon":125.97817,"name":"Supreme Fuel","kind":"fuel","sure":false,"hours":"Mo-Su 07:00-19:00"},
+{"id":"w1006781331","lat":8.27937,"lon":125.80855,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1032482555","lat":8.18082,"lon":125.85961,"name":"Petron","kind":"fuel","sure":true},
+{"id":"w1150596506","lat":8.02125,"lon":125.94986,"name":"Petro Gazz","kind":"fuel","sure":false},
+{"id":"w314671672","lat":8.49823,"lon":125.97841,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w401924149","lat":8.17632,"lon":125.99475,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w488784267","lat":8.38404,"lon":125.9999,"name":"Rosario Bus Terminal","kind":"terminal","sure":false},
+{"id":"w662118166","lat":8.44847,"lon":125.78729,"name":"Talacogon Transport Terminal","kind":"terminal","sure":false},
+{"id":"w886447951","lat":8.1812,"lon":125.99173,"name":"Bunawan Bus Terminal","kind":"terminal","sure":false},
+{"id":"w949917429","lat":8.02215,"lon":125.949,"name":"Gas station near Petro Gazz","kind":"fuel","sure":false}
+]

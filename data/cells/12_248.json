@@ -1,0 +1,10 @@
+[
+{"id":"n1828248686","lat":6.06358,"lon":124.49282,"name":"Maitum Terminal","kind":"terminal","sure":false},
+{"id":"n3388549496","lat":6.45997,"lon":124.33071,"name":"bulat-ag gas/hardware/grocery","kind":"fuel","sure":false},
+{"id":"n3388556301","lat":6.45839,"lon":124.33125,"name":"Terminal","kind":"terminal","sure":false},
+{"id":"n3388563676","lat":6.46468,"lon":124.33604,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"n5505195623","lat":6.34189,"lon":124.38188,"name":"BRDG Basilan","kind":"fuel","sure":false},
+{"id":"n6344099056","lat":6.15651,"lon":124.28069,"name":"Milbuk Van Terminal","kind":"terminal","sure":false},
+{"id":"w1193661337","lat":6.06307,"lon":124.49236,"name":"JIG Petrol","kind":"fuel","sure":false},
+{"id":"w1193661348","lat":6.06067,"lon":124.49513,"name":"Southfill","kind":"fuel","sure":false}
+]

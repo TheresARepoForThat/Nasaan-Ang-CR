@@ -1,0 +1,11 @@
+[
+{"id":"n4826877022","lat":5.81911,"lon":125.21003,"name":"E. Alegado Transport Station","kind":"terminal","sure":false},
+{"id":"n9073342160","lat":5.85814,"lon":125.00607,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1562720129","lat":5.9886,"lon":125.11697,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w397912739","lat":5.81871,"lon":125.20292,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w737545259","lat":5.81877,"lon":125.21061,"name":"Flying V","kind":"fuel","sure":false},
+{"id":"w737545272","lat":5.81863,"lon":125.2147,"name":"Seaoil","kind":"fuel","sure":false},
+{"id":"w737545274","lat":5.8214,"lon":125.22622,"name":"Seaoil","kind":"fuel","sure":false},
+{"id":"w979956502","lat":5.96936,"lon":125.28662,"name":"Petron","kind":"fuel","sure":true},
+{"id":"w979956512","lat":5.96758,"lon":125.28555,"name":"Seaoil","kind":"fuel","sure":true}
+]

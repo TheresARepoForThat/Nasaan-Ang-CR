@@ -1,0 +1,11 @@
+[
+{"id":"n4752192342","lat":9.02026,"lon":117.64647,"name":"Total","kind":"fuel","sure":false},
+{"id":"n4755698964","lat":9.03991,"lon":117.63504,"name":"Central Station","kind":"terminal","sure":false},
+{"id":"n9122030485","lat":9.23844,"lon":117.99285,"name":"Filoil","kind":"fuel","sure":false},
+{"id":"w1337951553","lat":9.23797,"lon":117.99506,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w1337951554","lat":9.23775,"lon":117.9939,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1337951555","lat":9.23795,"lon":117.9931,"name":"Star Oil","kind":"fuel","sure":false},
+{"id":"w1337953137","lat":9.23923,"lon":117.99873,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w739017498","lat":9.03446,"lon":117.64285,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w986886984","lat":9.23896,"lon":117.9979,"name":"Quezon Transport Terminal","kind":"terminal","sure":false}
+]

@@ -1,0 +1,21 @@
+[
+{"id":"n10839673691","lat":18.54412,"lon":121.02296,"name":"Gas","kind":"fuel","sure":false},
+{"id":"n12487605149","lat":18.56831,"lon":121.22362,"name":"SpeedTrac","kind":"fuel","sure":false},
+{"id":"n12499737468","lat":18.57837,"lon":121.21108,"name":"Save Oil","kind":"fuel","sure":false},
+{"id":"n12499737469","lat":18.58439,"lon":121.20362,"name":"Max's Fuel Station","kind":"fuel","sure":false},
+{"id":"n13518302734","lat":18.60403,"lon":121.06864,"name":"Florida Bus Terminal","kind":"terminal","sure":false},
+{"id":"n4738144327","lat":18.60124,"lon":121.09115,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"n4738144328","lat":18.60086,"lon":121.08598,"name":"Petron","kind":"fuel","sure":false},
+{"id":"n4738144329","lat":18.60087,"lon":121.0857,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"n4754411824","lat":18.60445,"lon":121.07769,"name":"Shell","kind":"fuel","sure":false},
+{"id":"n5002692836","lat":18.607,"lon":121.08432,"name":"Claveria Tours","kind":"terminal","sure":false},
+{"id":"n5002720527","lat":18.60088,"lon":121.08546,"name":"Van Terminal","kind":"terminal","sure":false},
+{"id":"n5344954238","lat":18.60066,"lon":121.08599,"name":"Florida Bus Booking Office","kind":"terminal","sure":false},
+{"id":"n7284171685","lat":18.5889,"lon":121.05655,"name":"Centrum Gas Station Claveria","kind":"fuel","sure":false},
+{"id":"n8448205364","lat":18.55832,"lon":121.23622,"name":"SpeedTrac","kind":"fuel","sure":false},
+{"id":"w1238480054","lat":18.58725,"lon":121.20065,"name":"JL Clean Fuel","kind":"fuel","sure":false,"hours":"24/7"},
+{"id":"w628460470","lat":18.54886,"lon":121.24884,"name":"Max's Fuel Station","kind":"fuel","sure":false},
+{"id":"w628584080","lat":18.57216,"lon":121.21874,"name":"Flying V","kind":"fuel","sure":false},
+{"id":"w628975182","lat":18.56597,"lon":121.22646,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w891129916","lat":18.60193,"lon":121.06242,"name":"Petron","kind":"fuel","sure":false}
+]

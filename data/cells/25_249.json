@@ -1,0 +1,9 @@
+[
+{"id":"n4751791221","lat":12.55473,"lon":124.99996,"name":"Rawis-Laoang Bus Terminal","kind":"terminal","sure":false},
+{"id":"w1135318965","lat":12.51044,"lon":124.65568,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w318881215","lat":12.50104,"lon":124.64624,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w319485262","lat":12.50916,"lon":124.59619,"name":"FMB Gas Station","kind":"fuel","sure":false},
+{"id":"w817977439","lat":12.50315,"lon":124.62344,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w867863199","lat":12.55272,"lon":124.99658,"name":"Petron","kind":"fuel","sure":false,"hours":"Mo-Su 06:30-18:00"},
+{"id":"w951603098","lat":12.54058,"lon":124.87749,"name":"Gas station","kind":"fuel","sure":false}
+]

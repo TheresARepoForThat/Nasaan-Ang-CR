@@ -1,0 +1,7 @@
+[
+{"id":"n1708164874","lat":6.96635,"lon":125.72459,"name":"Kaputian Bus Terminal","kind":"terminal","sure":false},
+{"id":"n9796084517","lat":6.96561,"lon":125.72447,"name":"Petro Gazz","kind":"fuel","sure":false},
+{"id":"n9796104118","lat":6.97024,"lon":125.72524,"name":"Petro Gazz","kind":"fuel","sure":false},
+{"id":"w1383766256","lat":6.93622,"lon":125.71986,"name":"Public CR","kind":"toilets","sure":true,"customers":true},
+{"id":"w314523079","lat":6.96318,"lon":125.72408,"name":"Holy Infant","kind":"fuel","sure":false}
+]

@@ -1,0 +1,17 @@
+[
+{"id":"n3876058632","lat":12.15304,"lon":120.0877,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4084337161","lat":12.19815,"lon":120.24153,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4164248963","lat":12.19679,"lon":120.24077,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4164249039","lat":12.19702,"lon":120.23914,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4164249221","lat":12.19811,"lon":120.24097,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4164249284","lat":12.1982,"lon":120.24103,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4164249389","lat":12.19854,"lon":120.24144,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4343831605","lat":12.19701,"lon":120.24076,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4343831635","lat":12.19816,"lon":120.24157,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n4630910891","lat":12.01261,"lon":120.19543,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w1054115232","lat":12.00291,"lon":120.19895,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1158664061","lat":12.05694,"lon":120.18489,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w245901934","lat":12.02768,"lon":120.17797,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w245910054","lat":12.02544,"lon":120.18061,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w542077874","lat":12.02347,"lon":120.18363,"name":"Gas station","kind":"fuel","sure":false}
+]

@@ -1,0 +1,16 @@
+[
+{"id":"n11575767671","lat":9.16603,"lon":123.52352,"name":"Bucafe","kind":"other","sure":true,"hours":"Mo, Tu, Th-Su"},
+{"id":"n13472631274","lat":9.19011,"lon":123.5845,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n5126346876","lat":9.19617,"lon":123.65581,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"n6970712985","lat":9.12133,"lon":123.5756,"name":"Public CR near EcoOil","kind":"toilets","sure":true},
+{"id":"w1530734021","lat":9.16184,"lon":123.5221,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w595691886","lat":9.21198,"lon":123.51428,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w706527251","lat":9.12611,"lon":123.63275,"name":"JAC's Gas Station","kind":"fuel","sure":false},
+{"id":"w745538284","lat":9.19756,"lon":123.65373,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w745538288","lat":9.24889,"lon":123.5903,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w745538290","lat":9.24235,"lon":123.57843,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w745538305","lat":9.21825,"lon":123.52328,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w759957329","lat":9.12617,"lon":123.6366,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w767428014","lat":9.12801,"lon":123.64665,"name":"Lazage Refilling Station","kind":"fuel","sure":false},
+{"id":"w769548249","lat":9.12027,"lon":123.57489,"name":"EcoOil","kind":"fuel","sure":false}
+]

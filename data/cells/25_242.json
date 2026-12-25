@@ -1,0 +1,17 @@
+[
+{"id":"n11363364388","lat":12.71533,"lon":121.48368,"name":"Total","kind":"fuel","sure":false},
+{"id":"w1035486159","lat":12.85988,"lon":121.4562,"name":"Caltex","kind":"fuel","sure":false},
+{"id":"w1067783457","lat":12.86102,"lon":121.45584,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w1424709657","lat":12.59929,"lon":121.48763,"name":"Dassen","kind":"fuel","sure":false},
+{"id":"w1540942139","lat":12.96757,"lon":121.4757,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w1540942152","lat":12.97196,"lon":121.47475,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w254092606","lat":12.9785,"lon":121.47843,"name":"Shell","kind":"fuel","sure":false,"hours":"Mo-Su 05:00-21:00"},
+{"id":"w341117493","lat":12.59902,"lon":121.48354,"name":"Gas station","kind":"fuel","sure":false},
+{"id":"w343780319","lat":12.63543,"lon":121.49428,"name":"Seaoil","kind":"fuel","sure":false},
+{"id":"w731817088","lat":12.96699,"lon":121.47797,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w751443716","lat":12.86518,"lon":121.45572,"name":"Public CR","kind":"toilets","sure":true},
+{"id":"w760091113","lat":12.74986,"lon":121.4821,"name":"Fil Oil","kind":"fuel","sure":false},
+{"id":"w760091128","lat":12.74665,"lon":121.48755,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w760091131","lat":12.74629,"lon":121.48725,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w986124041","lat":12.75672,"lon":121.47266,"name":"Caltex","kind":"fuel","sure":false}
+]

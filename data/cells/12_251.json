@@ -1,0 +1,10 @@
+[
+{"id":"n4080686412","lat":6.40996,"lon":125.6141,"name":"Malita Bus Terminal","kind":"terminal","sure":false},
+{"id":"n4929845000","lat":6.19993,"lon":125.70004,"name":"Don Marcelino Terminal","kind":"terminal","sure":false},
+{"id":"w1312716362","lat":6.45279,"lon":125.56491,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w1473741103","lat":6.4144,"lon":125.60671,"name":"Petron","kind":"fuel","sure":false},
+{"id":"w157716450","lat":6.20128,"lon":125.70125,"name":"MyGas","kind":"fuel","sure":false},
+{"id":"w436189554","lat":6.41374,"lon":125.60612,"name":"Shell","kind":"fuel","sure":false},
+{"id":"w573766855","lat":6.4147,"lon":125.61031,"name":"Phoenix","kind":"fuel","sure":false},
+{"id":"w978026491","lat":6.34077,"lon":125.64353,"name":"Petron","kind":"fuel","sure":false}
+]
